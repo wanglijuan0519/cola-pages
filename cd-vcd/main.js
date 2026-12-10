@@ -99,10 +99,11 @@ function paintChain() {
   document.getElementById('insB').classList.toggle('show', S.mode === 'vcd');
 }
 function paintChainActive() {
-  const list = chainFor(S.mode);
-  const i = S.chainStep % list.length;
+  const list = chainFor(S.mode) || [];
+  if (!list.length) return;
+  const i = ((Math.floor(S.chainStep) % list.length) + list.length) % list.length;
   [...strip.children].forEach((el, k) => el.classList.toggle('on', k === i));
-  const b = list[i];
+  const b = list[i] || list[0];
   detail.textContent = `${b.n} — ${DETAIL[b.k] || ''}`;
   document.querySelectorAll('#spec-rows .v.hot').forEach(() => {});
 }
@@ -424,7 +425,10 @@ let acc = 0;
 let tourStage = 0;
 
 function frame(now) {
-  const dt = Math.min(0.05, (now - prev) / 1000);
+  // the first rAF timestamp can precede the performance.now() captured above, and a
+  // negative dt used to drive S.t below zero -> chainStep -1 -> whole loop dies.
+  const raw = (now - prev) / 1000;
+  const dt = Math.max(0, Math.min(0.05, raw));
   prev = now;
 
   if (S.playing) step(dt);
@@ -453,7 +457,11 @@ function frame(now) {
     }
   }
 
-  render();
+  try {
+    render();
+  } catch (err) {
+    console.error('render failed', err);
+  }
   requestAnimationFrame(frame);
 }
 

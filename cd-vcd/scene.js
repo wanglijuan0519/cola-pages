@@ -597,7 +597,8 @@ export function step(dt) {
   dust.position.y = Math.sin(S.t * 0.18) * 0.5;
   dust.rotation.y = S.t * 0.006;
 
-  S.chainStep = Math.floor((S.t * 1.15) % chainFor(S.mode).length);
+  const chainLen = (chainFor(S.mode) || []).length || 1;
+  S.chainStep = Math.max(0, Math.floor((Math.max(0, S.t) * 1.15) % chainLen));
 
   const V = VIEWS[S.view] || VIEWS.overview;
   let targetPos = V.pos.clone();
