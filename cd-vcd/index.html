@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<title>CD 机 × VCD 机 · 拆开看</title>
+<style>
+  :root{
+    --ink:#14181d; --muted:#6b7684; --line:rgba(20,24,29,.10);
+    --accent:#d8202f; --accent-soft:#fff4f5;
+    --card:rgba(255,255,255,.90);
+  }
+  *{box-sizing:border-box; -webkit-font-smoothing:antialiased;}
+  html,body{margin:0;height:100%;background:#e9edf1;overflow:hidden;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+    color:var(--ink);}
+  #viewport{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;}
+  #stage{position:relative;width:1600px;height:900px;flex:none;
+    transform-origin:center center;overflow:hidden;
+    background:linear-gradient(180deg,#f8fafc 0%, #eef2f6 55%, #e5eaef 100%);}
+  #gl{position:absolute;inset:0;width:1600px;height:900px;display:block;}
+  #leaders{position:absolute;inset:0;width:1600px;height:900px;pointer-events:none;}
+
+  .card{position:absolute;background:var(--card);border:1px solid var(--line);
+    border-radius:13px;box-shadow:0 10px 30px rgba(16,24,40,.07),0 1px 0 rgba(255,255,255,.7) inset;
+    backdrop-filter:blur(8px);}
+  .card h3{margin:0;font-size:11px;letter-spacing:.16em;color:var(--muted);font-weight:600;text-transform:uppercase;}
+
+  /* ---------- header ---------- */
+  #hdr{position:absolute;left:48px;top:38px;}
+  #hdr .kicker{font-size:11px;letter-spacing:.34em;color:var(--muted);font-weight:600;}
+  #hdr h1{margin:9px 0 0;font-size:44px;line-height:1.02;letter-spacing:-.02em;font-weight:700;}
+  #hdr h1 .x{color:#aab3bd;font-weight:300;padding:0 4px;}
+  #hdr .sub{margin-top:9px;font-size:14px;color:var(--muted);letter-spacing:.02em;}
+
+  /* ---------- mode tabs ---------- */
+  #tabs{position:absolute;right:48px;top:38px;display:flex;gap:8px;
+    background:rgba(255,255,255,.8);border:1px solid var(--line);border-radius:11px;padding:5px;
+    box-shadow:0 8px 24px rgba(16,24,40,.06);}
+  #tabs button{border:0;background:transparent;font:inherit;font-size:13.5px;font-weight:600;
+    color:var(--muted);padding:9px 16px;border-radius:8px;cursor:pointer;transition:.18s;letter-spacing:.02em;}
+  #tabs button:hover{color:var(--ink);}
+  #tabs button.on{background:var(--ink);color:#fff;box-shadow:0 4px 12px rgba(20,24,29,.22);}
+  #tabs button small{display:block;font-size:9.5px;font-weight:500;opacity:.6;letter-spacing:.08em;margin-top:1px;}
+
+  /* ---------- spec panel ---------- */
+  #spec{left:48px;top:206px;width:330px;padding:18px 20px 14px;}
+  #spec .rows{margin-top:12px;}
+  #spec .row{display:flex;justify-content:space-between;align-items:baseline;
+    padding:7.5px 0;border-bottom:1px dashed rgba(20,24,29,.07);}
+  #spec .row:last-child{border-bottom:0;}
+  #spec .k{font-size:12.5px;color:var(--muted);letter-spacing:.02em;}
+  #spec .v{font-size:14px;font-weight:600;font-variant-numeric:tabular-nums;
+    font-family:"SF Mono",ui-monospace,Menlo,monospace;letter-spacing:-.01em;}
+  #spec .v em{font-style:normal;font-size:11px;color:var(--muted);font-weight:500;margin-left:3px;}
+  #spec .v.hot{color:var(--accent);}
+  #spec .note{margin-top:11px;font-size:11.5px;line-height:1.55;color:var(--muted);}
+
+  /* ---------- insets ---------- */
+  #insA{right:48px;top:96px;width:372px;padding:14px 16px 12px;}
+  #insA canvas{display:block;margin-top:10px;width:340px;height:236px;}
+  #insA .cap{margin-top:8px;font-size:11.5px;color:var(--muted);line-height:1.5;}
+  #insB{right:48px;top:436px;width:372px;padding:14px 16px 12px;display:none;}
+  #insB.show{display:block;}
+  #insB canvas{display:block;margin-top:8px;width:340px;height:132px;}
+  #insB .cap{margin-top:6px;font-size:11.5px;color:var(--muted);line-height:1.5;}
+
+  /* ---------- chain ---------- */
+  #chain{left:48px;bottom:40px;width:1112px;padding:15px 18px 14px;}
+  #chain .strip{display:flex;align-items:stretch;gap:6px;margin-top:12px;}
+  .blk{flex:1;min-width:0;border:1px solid #e4e9ef;border-radius:9px;background:#fff;
+    padding:9px 7px 8px;position:relative;transition:.22s;
+    display:flex;flex-direction:column;justify-content:flex-start;}
+  .blk .n{font-family:"SF Mono",ui-monospace,Menlo,monospace;font-size:9px;color:#b3bcc6;
+    letter-spacing:.06em;line-height:1;}
+  .blk .t{font-size:11.5px;font-weight:600;margin-top:5px;letter-spacing:-.01em;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .blk .s{font-size:9.5px;color:var(--muted);margin-top:3px;line-height:1.3;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .blk.on{border-color:var(--accent);background:var(--accent-soft);
+    box-shadow:0 0 0 1px var(--accent),0 6px 16px rgba(216,32,47,.16);transform:translateY(-2px);}
+  .blk.on .n{color:var(--accent);}
+  .blk.on .t{color:var(--accent);}
+  .blk.shared{border-style:dashed;}
+
+  #chain h3 #lgd{float:right;font-size:10.5px;letter-spacing:.04em;color:#9aa5b1;text-transform:none;font-weight:500;}
+  #chain .detail{margin-top:11px;font-size:12.5px;color:var(--ink);line-height:1.5;
+    display:flex;gap:9px;align-items:baseline;}
+  #chain .detail .dot{flex:none;width:6px;height:6px;border-radius:50%;background:var(--accent);
+    transform:translateY(-2px);}
+  #chain .detail span.body{color:#333c46;}
+
+  /* ---------- controls ---------- */
+  #ctrl{right:48px;bottom:40px;width:372px;padding:15px 16px 13px;}
+  #ctrl .grp{display:flex;gap:6px;margin-top:9px;flex-wrap:wrap;}
+  #ctrl button{border:1px solid #e0e6ec;background:#fff;font:inherit;font-size:12px;font-weight:600;
+    color:#3d4650;padding:7px 11px;border-radius:8px;cursor:pointer;transition:.16s;letter-spacing:.01em;}
+  #ctrl button:hover{border-color:#c8d1da;background:#fbfcfd;}
+  #ctrl button.on{background:var(--ink);border-color:var(--ink);color:#fff;}
+  #ctrl .lbl{font-size:10.5px;color:var(--muted);letter-spacing:.14em;margin-top:10px;font-weight:600;}
+  #ctrl .lbl:first-child{margin-top:0;}
+
+  /* ---------- labels ---------- */
+  .lab{position:absolute;transform:translate(-50%,-50%);pointer-events:none;
+    font-size:11.5px;font-weight:600;letter-spacing:.01em;white-space:nowrap;
+    background:rgba(255,255,255,.94);border:1px solid var(--line);
+    padding:5px 10px;border-radius:7px;color:#2b333c;
+    box-shadow:0 4px 14px rgba(16,24,40,.09);opacity:0;transition:opacity .3s;}
+  .lab.show{opacity:1;}
+  .lab b{font-weight:600;}
+  .lab i{font-style:normal;color:var(--muted);font-size:10.5px;margin-left:5px;}
+
+  /* ---------- hint ---------- */
+  #ctrl .keys{margin-top:9px;font-size:10px;color:#9aa5b1;letter-spacing:.03em;line-height:1.5;}
+</style>
+</head>
+<body>
+<div id="viewport">
+  <div id="stage">
+    <canvas id="gl" width="1600" height="900"></canvas>
+    <svg id="leaders" viewBox="0 0 1600 900"></svg>
+
+    <div id="hdr">
+      <div class="kicker">拆机 · 光学读取系统</div>
+      <h1>CD 机 <span class="x">×</span> VCD 机</h1>
+      <div class="sub">同一套光路与伺服，两套后端</div>
+    </div>
+
+    <div id="tabs">
+      <button data-mode="cd" class="on">CD-DA<small>纯音频</small></button>
+      <button data-mode="vcd">VCD<small>MPEG-1 影音</small></button>
+    </div>
+
+    <div id="spec" class="card">
+      <h3>关键参数</h3>
+      <div class="rows" id="spec-rows"></div>
+      <div class="note" id="spec-note"></div>
+    </div>
+
+    <div id="insA" class="card">
+      <h3>轨迹显微镜 · 1.6 µm 一轨</h3>
+      <canvas id="cvA" width="680" height="472"></canvas>
+      <div class="cap">红外光斑落在坑与陆地上，反射强弱不同 —— 差别只有“有坑/无坑”，读出来就是一串 0 和 1。</div>
+    </div>
+
+    <div id="insB" class="card">
+      <h3>MPEG-1 帧序 · 解码 ≠ 显示</h3>
+      <canvas id="cvB" width="680" height="264"></canvas>
+      <div class="cap">B 帧要靠前后两帧才能算出来，所以必须先按解码顺序读、再按显示顺序排队。</div>
+    </div>
+
+    <div id="chain" class="card">
+      <h3>信号链 · 从光到画面<span id="lgd">虚线 = 两机共用的同一段电路</span></h3>
+      <div class="strip" id="strip"></div>
+      <div class="detail"><span class="dot"></span><span class="body" id="detail"></span></div>
+    </div>
+
+    <div id="ctrl" class="card">
+      <div class="lbl">视角</div>
+      <div class="grp" id="viewbtns">
+        <button data-view="overview" class="on">全景</button>
+        <button data-view="pickup">读出头</button>
+        <button data-view="disc">盘片</button>
+      </div>
+      <div class="lbl">动作</div>
+      <div class="grp">
+        <button id="btnPlay" class="on">暂停</button>
+        <button id="btnServo">伺服演示</button>
+        <button id="btnCut">剖切外壳</button>
+      </div>
+      <div class="lbl">追踪半径 <span id="trkR" style="color:#14181d;font-weight:600"></span>
+        <span style="float:right">音圈行程 <span id="focE" style="color:#14181d;font-weight:600"></span></span></div>
+      <div class="keys">拖动旋转 · 滚轮缩放 · 空格暂停 · 1–3 换视角 · M 换机型</div>
+    </div>
+
+  </div>
+</div>
+<script>
+window.__err=[];
+addEventListener('error',e=>{window.__err.push(e.message+' @ '+e.filename+':'+e.lineno);document.title='ERR '+window.__err.join(' || ');});
+addEventListener('unhandledrejection',e=>{document.title='REJ '+String(e.reason);});
+</script>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
