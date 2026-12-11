@@ -1617,55 +1617,51 @@ window.DRAMA_DATA = {
     "subtitle": "第十回 · 那雪正下得紧",
     "style": "ink-shadow",
     "fps": 30,
-    "duration": 100.19,
+    "duration": 105.997,
     "coverHold": 0.7,
     "coverImage": "./assets/img/cover.webp",
     "audioSrc": "./audio/master.mp3",
     "scenes": [
       {
         "id": "scene-field",
-        "title": "沧州严冬 · 打发去看草料场",
-        "start": 0.0,
-        "end": 8.0,
+        "title": "沧州 · 草料场",
+        "start": 0.41,
+        "end": 7.55,
         "background": "./assets/img/bg_field.webp",
         "camera": {
-          "mode": "push-in",
-          "fromScale": 1.01,
-          "toScale": 1.04
+          "mode": "drift",
+          "fromScale": 1.04,
+          "toScale": 1.09,
+          "dir": "right"
         },
-        "mist": true,
-        "mistAlpha": 0.12,
         "particles": {
           "type": "snow",
-          "count": 60,
-          "opacity": 0.7
-        },
-        "actors": []
+          "count": 70,
+          "opacity": 0.55
+        }
       },
       {
         "id": "scene-field-linchong",
-        "title": "这屋如何过得一冬",
-        "start": 8.0,
-        "end": 11.64,
+        "title": "草厅 · 这屋如何过得一冬",
+        "start": 7.55,
+        "end": 10.8,
         "background": "./assets/img/bg_field.webp",
         "camera": {
           "mode": "push-in",
-          "fromScale": 1.03,
-          "toScale": 1.07
+          "fromScale": 1.02,
+          "toScale": 1.08
         },
-        "mist": true,
-        "mistAlpha": 0.13,
         "particles": {
           "type": "snow",
-          "count": 62,
-          "opacity": 0.7
+          "count": 60,
+          "opacity": 0.5
         },
         "actors": [
           {
             "id": "linchong",
-            "slot": "left",
-            "bottom": 40,
-            "maxHeight": 700,
+            "x": 1290,
+            "bottom": 120,
+            "maxHeight": 640,
             "motion": "breathe",
             "groundShadow": true,
             "src": "./assets/img/pose_linchong.webp"
@@ -1674,74 +1670,182 @@ window.DRAMA_DATA = {
       },
       {
         "id": "scene-collapse",
-        "title": "草厅被雪压倒",
-        "start": 11.64,
-        "end": 24.0,
+        "title": "雪压塌了草厅",
+        "start": 10.8,
+        "end": 19.63,
         "background": "./assets/img/bg_collapse.webp",
         "camera": {
           "mode": "push-in",
-          "fromScale": 1.02,
-          "toScale": 1.12,
-          "shakes": [
-            {
-              "at": 19.56,
-              "duration": 0.4,
-              "amp": 8
-            }
-          ]
+          "fromScale": 1.05,
+          "toScale": 1.12
         },
-        "mist": true,
-        "mistAlpha": 0.16,
+        "particles": {
+          "type": "snow",
+          "count": 80,
+          "opacity": 0.6
+        },
+        "shakes": [
+          {
+            "at": 13.25,
+            "duration": 0.5,
+            "amp": 6
+          }
+        ]
+      },
+      {
+        "id": "scene-collapse-linchong",
+        "title": "怎地好",
+        "start": 19.63,
+        "end": 24.43,
+        "background": "./assets/img/bg_collapse.webp",
+        "camera": {
+          "mode": "push-in",
+          "fromScale": 1.08,
+          "toScale": 1.14
+        },
         "particles": {
           "type": "snow",
           "count": 70,
-          "opacity": 0.75
+          "opacity": 0.55
         },
         "actors": [
           {
             "id": "linchong",
-            "slot": "right",
-            "bottom": 30,
-            "maxHeight": 660,
+            "x": 1000,
+            "bottom": 110,
+            "maxHeight": 700,
             "motion": "breathe",
             "groundShadow": true,
             "src": "./assets/img/pose_linchong.webp"
-          }
-        ],
-        "flashes": [
-          {
-            "at": 19.6,
-            "duration": 0.3,
-            "color": "#dfe8f2",
-            "peakOpacity": 0.18
           }
         ]
       },
       {
         "id": "scene-road",
-        "title": "半里外的古庙",
-        "start": 24.0,
-        "end": 30.48,
+        "title": "半里外有座古庙",
+        "start": 24.43,
+        "end": 31.45,
         "background": "./assets/img/bg_temple.webp",
         "camera": {
-          "mode": "push-in",
-          "fromScale": 1.0,
-          "toScale": 1.07
+          "mode": "drift",
+          "fromScale": 1.1,
+          "toScale": 1.04,
+          "dir": "left"
         },
         "mist": true,
-        "mistColor": "205, 172, 138",
+        "mistColor": "215, 160, 125",
         "mistAlpha": 0.16,
         "particles": {
           "type": "snow",
-          "count": 55,
-          "opacity": 0.7
+          "count": 70,
+          "opacity": 0.5
+        }
+      },
+      {
+        "id": "scene-eaves",
+        "title": "庙檐下 · 三人看火",
+        "start": 31.45,
+        "end": 52.83,
+        "background": "./assets/img/bg_temple.webp",
+        "camera": {
+          "mode": "push-in",
+          "fromScale": 1.03,
+          "toScale": 1.13
+        },
+        "mist": true,
+        "mistColor": "215, 160, 125",
+        "mistAlpha": 0.2,
+        "particles": {
+          "type": "embers",
+          "count": 30,
+          "opacity": 0.6
         },
         "actors": [
           {
-            "id": "linchong",
-            "slot": "left",
-            "bottom": 20,
+            "id": "luyu",
+            "x": 1180,
+            "bottom": 132,
+            "maxHeight": 780,
+            "z": 23,
+            "motion": "breathe",
+            "groundShadow": true,
+            "src": "./assets/img/pose_luyu.webp"
+          },
+          {
+            "id": "fuan",
+            "x": 905,
+            "bottom": 128,
             "maxHeight": 430,
+            "z": 21,
+            "motion": "breathe",
+            "groundShadow": true,
+            "src": "./assets/img/pose_fuan.webp"
+          },
+          {
+            "id": "chabo",
+            "x": 395,
+            "bottom": 78,
+            "maxHeight": 470,
+            "z": 24,
+            "motion": "breathe",
+            "groundShadow": true,
+            "shadowWidth": 210,
+            "src": "./assets/img/pose_chabo.webp"
+          }
+        ],
+        "inserts": [
+          {
+            "start": 33.28,
+            "end": 38.2,
+            "src": "./assets/img/ins_fire.webp",
+            "mode": "card",
+            "position": "left",
+            "cardWidth": 360,
+            "cardHeight": 360,
+            "padding": "0 0 300px 100px",
+            "cardScrim": 0.1
+          }
+        ],
+        "flashes": [
+          {
+            "at": 33.48,
+            "duration": 0.3,
+            "color": "#e0a35c",
+            "peakOpacity": 0.2
+          }
+        ],
+        "pulses": [
+          {
+            "at": 43.56,
+            "duration": 0.8,
+            "peakOpacity": 0.1
+          }
+        ]
+      },
+      {
+        "id": "scene-inside",
+        "title": "庙内 · 天可怜见林冲",
+        "start": 52.86,
+        "end": 56.16,
+        "background": "./assets/img/bg_interior.webp",
+        "camera": {
+          "mode": "push-in",
+          "fromScale": 1.06,
+          "toScale": 1.18
+        },
+        "pulses": [
+          {
+            "at": 52.98,
+            "duration": 0.7,
+            "peakOpacity": 0.16
+          }
+        ],
+        "actors": [
+          {
+            "id": "linchong",
+            "x": 980,
+            "bottom": 96,
+            "maxHeight": 720,
             "motion": "breathe",
             "groundShadow": true,
             "src": "./assets/img/pose_linchong.webp"
@@ -1749,64 +1853,92 @@ window.DRAMA_DATA = {
         ]
       },
       {
-        "id": "scene-eaves",
-        "title": "庙檐下 · 三人邀功",
-        "start": 30.48,
-        "end": 58.14,
+        "id": "scene-kill",
+        "title": "雪地 · 泼贼那里去",
+        "start": 56.16,
+        "end": 82.32,
         "background": "./assets/img/bg_temple.webp",
         "camera": {
           "mode": "push-in",
-          "fromScale": 1.06,
-          "toScale": 1.15,
+          "fromScale": 1.02,
+          "toScale": 1.11,
           "shakes": [
             {
-              "at": 50.5,
+              "at": 56.22,
               "duration": 0.35,
-              "amp": 9
+              "amp": 16
+            },
+            {
+              "at": 57.6,
+              "duration": 0.3,
+              "amp": 10
+            },
+            {
+              "at": 75.24,
+              "duration": 0.5,
+              "amp": 13
             }
           ]
         },
-        "mist": true,
-        "mistColor": "215, 160, 125",
-        "mistAlpha": 0.18,
         "particles": {
-          "type": "embers",
-          "count": 26,
-          "opacity": 0.55
+          "type": "snow",
+          "count": 90,
+          "opacity": 0.65
         },
         "actors": [
           {
-            "id": "three",
-            "slot": "right",
-            "bottom": 20,
-            "maxHeight": 720,
+            "id": "linchong",
+            "x": 560,
+            "bottom": 104,
+            "maxHeight": 810,
+            "z": 26,
+            "flipX": true,
             "motion": "breathe",
             "groundShadow": true,
-            "src": "./assets/img/pose_three.webp"
-          }
-        ],
-        "inserts": [
+            "src": "./assets/img/pose_linchong.webp"
+          },
           {
-            "start": 32.0,
-            "end": 40.0,
-            "src": "./assets/img/ins_fire.webp",
-            "mode": "card",
-            "position": "left",
-            "cardWidth": 380,
-            "cardHeight": 380,
-            "padding": "0 0 360px 120px",
-            "cardScrim": 0.1
+            "id": "luyu",
+            "x": 1085,
+            "bottom": 116,
+            "maxHeight": 730,
+            "z": 23,
+            "motion": "breathe",
+            "groundShadow": true,
+            "src": "./assets/img/pose_luyu.webp"
+          },
+          {
+            "id": "chabo",
+            "x": 790,
+            "bottom": 30,
+            "maxHeight": 200,
+            "z": 18,
+            "start": 57.6,
+            "motion": "none",
+            "groundShadow": false,
+            "src": "./assets/img/pose_chabo_fallen.webp"
+          },
+          {
+            "id": "fuan",
+            "x": 1600,
+            "bottom": 22,
+            "maxHeight": 195,
+            "z": 17,
+            "start": 58.15,
+            "motion": "none",
+            "groundShadow": false,
+            "src": "./assets/img/pose_fuan_fallen.webp"
           }
         ],
         "flashes": [
           {
-            "at": 32.2,
-            "duration": 0.28,
-            "color": "#e0a35c",
-            "peakOpacity": 0.22
+            "at": 56.22,
+            "duration": 0.26,
+            "color": "#c9d6e2",
+            "peakOpacity": 0.24
           },
           {
-            "at": 50.5,
+            "at": 75.24,
             "duration": 0.3,
             "color": "#c24c36",
             "peakOpacity": 0.26
@@ -1814,176 +1946,65 @@ window.DRAMA_DATA = {
         ]
       },
       {
-        "id": "scene-inside",
-        "title": "庙内 · 大石靠门",
-        "start": 58.14,
-        "end": 65.8,
+        "id": "scene-inner",
+        "title": "庙内 · 天地之大",
+        "start": 82.32,
+        "end": 100.9,
         "background": "./assets/img/bg_interior.webp",
         "camera": {
-          "mode": "push-in",
-          "fromScale": 1.02,
-          "toScale": 1.12,
-          "shakes": [
-            {
-              "at": 58.2,
-              "duration": 0.3,
-              "amp": 6
-            },
-            {
-              "at": 61.56,
-              "duration": 0.45,
-              "amp": 16
-            }
-          ]
+          "mode": "pull-out",
+          "fromScale": 1.16,
+          "toScale": 1.04
         },
-        "mist": true,
-        "mistAlpha": 0.1,
         "particles": {
-          "type": "dust",
-          "count": 22,
-          "opacity": 0.4
+          "type": "embers",
+          "count": 12,
+          "opacity": 0.35
         },
+        "pulses": [
+          {
+            "at": 90.35,
+            "duration": 1.0,
+            "peakOpacity": 0.12
+          }
+        ],
         "actors": [
           {
             "id": "linchong",
-            "slot": "center",
-            "bottom": 40,
-            "maxHeight": 700,
+            "x": 960,
+            "bottom": 92,
+            "maxHeight": 720,
             "motion": "breathe",
             "groundShadow": true,
             "src": "./assets/img/pose_linchong.webp"
-          }
-        ],
-        "flashes": [
-          {
-            "at": 58.2,
-            "duration": 0.3,
-            "color": "#dfe8f2",
-            "peakOpacity": 0.16
-          },
-          {
-            "at": 61.56,
-            "duration": 0.35,
-            "color": "#c24c36",
-            "peakOpacity": 0.4
-          }
-        ]
-      },
-      {
-        "id": "scene-kill",
-        "title": "雪地 · 情理难容",
-        "start": 65.8,
-        "end": 92.22,
-        "background": "./assets/img/bg_temple.webp",
-        "camera": {
-          "mode": "push-in",
-          "fromScale": 1.04,
-          "toScale": 1.16,
-          "shakes": [
-            {
-              "at": 65.9,
-              "duration": 0.45,
-              "amp": 18
-            },
-            {
-              "at": 83.2,
-              "duration": 0.45,
-              "amp": 16
-            },
-            {
-              "at": 90.0,
-              "duration": 0.4,
-              "amp": 14
-            }
-          ]
-        },
-        "mist": true,
-        "mistColor": "200, 150, 120",
-        "mistAlpha": 0.2,
-        "particles": {
-          "type": "snow",
-          "count": 70,
-          "opacity": 0.8
-        },
-        "actors": [
-          {
-            "id": "linchong",
-            "slot": "right",
-            "bottom": 30,
-            "maxHeight": 700,
-            "motion": "breathe",
-            "groundShadow": true,
-            "src": "./assets/img/pose_linchong.webp"
-          },
-          {
-            "id": "three",
-            "slot": "left",
-            "bottom": 20,
-            "maxHeight": 600,
-            "motion": "breathe",
-            "groundShadow": true,
-            "src": "./assets/img/pose_three.webp",
-            "flipX": true
-          }
-        ],
-        "inserts": [
-          {
-            "start": 85.5,
-            "end": 91.8,
-            "src": "./assets/img/ins_fire.webp",
-            "mode": "card",
-            "position": "center",
-            "cardWidth": 340,
-            "cardHeight": 340,
-            "padding": "0 0 430px 0",
-            "cardScrim": 0.12
-          }
-        ],
-        "flashes": [
-          {
-            "at": 65.9,
-            "duration": 0.3,
-            "color": "#f6ddb0",
-            "peakOpacity": 0.4
-          },
-          {
-            "at": 83.2,
-            "duration": 0.3,
-            "color": "#c24c36",
-            "peakOpacity": 0.44
-          },
-          {
-            "at": 90.1,
-            "duration": 0.32,
-            "color": "#c24c36",
-            "peakOpacity": 0.4
           }
         ]
       },
       {
         "id": "scene-out",
-        "title": "提枪走进风雪里",
-        "start": 92.22,
-        "end": 100.19,
+        "title": "走进风雪里",
+        "start": 100.9,
+        "end": 105.997,
         "background": "./assets/img/bg_field.webp",
         "camera": {
           "mode": "pull-out",
-          "fromScale": 1.12,
-          "toScale": 1.02
+          "fromScale": 1.02,
+          "toScale": 1.13
         },
         "mist": true,
-        "mistAlpha": 0.14,
+        "mistColor": "200, 210, 225",
+        "mistAlpha": 0.18,
         "particles": {
           "type": "snow",
-          "count": 80,
-          "opacity": 0.8
+          "count": 95,
+          "opacity": 0.7
         },
         "actors": [
           {
             "id": "linchong",
-            "slot": "left",
-            "bottom": 25,
-            "maxHeight": 470,
+            "x": 1080,
+            "bottom": 96,
+            "maxHeight": 520,
             "motion": "breathe",
             "groundShadow": true,
             "src": "./assets/img/pose_linchong.webp"
@@ -1993,217 +2014,247 @@ window.DRAMA_DATA = {
     ]
   },
   "timing": {
-    "duration": 100.193,
+    "duration": 105.997,
     "source": "whisper_json_rms",
     "lines": [
       {
         "id": "line-000",
         "index": 0,
         "role": "旁白",
-        "direction": "",
+        "direction": "沉缓",
         "text": "“严冬，沧州。管营一句话，打发林冲去看草料场。”",
-        "start": 0.54,
-        "end": 8.0,
+        "start": 0.96,
+        "end": 6.9,
         "confidence": "whisper_rms"
       },
       {
         "id": "line-001",
         "index": 1,
         "role": "林冲",
-        "direction": "",
+        "direction": "低声",
         "text": "“这屋如何过得一冬？”",
-        "start": 8.04,
-        "end": 11.64,
+        "start": 7.6,
+        "end": 10.05,
         "confidence": "whisper_rms"
       },
       {
         "id": "line-002a",
         "index": 2,
         "role": "旁白",
-        "direction": "",
+        "direction": "沉缓",
         "text": "“他挑了酒葫芦去沽酒。",
-        "start": 11.64,
-        "end": 14.867,
+        "start": 10.85,
+        "end": 13.804,
         "confidence": "whisper_rms"
       },
       {
         "id": "line-002b",
         "index": 2,
         "role": "旁白",
-        "direction": "",
+        "direction": "沉缓",
         "text": "回来时，两间草厅已被雪压塌了。”",
-        "start": 14.867,
-        "end": 19.56,
+        "start": 13.804,
+        "end": 18.1,
         "confidence": "whisper_rms"
       },
       {
         "id": "line-003",
         "index": 3,
         "role": "林冲",
-        "direction": "",
+        "direction": "怔住",
         "text": "“怎地好……又没把火处。”",
-        "start": 19.56,
-        "end": 23.94,
+        "start": 19.68,
+        "end": 23.04,
         "confidence": "whisper_rms"
       },
       {
         "id": "line-004",
         "index": 4,
         "role": "旁白",
-        "direction": "",
+        "direction": "沉缓",
         "text": "“半里外有座古庙。他把大石靠了庙门。”",
-        "start": 24.78,
-        "end": 30.48,
+        "start": 24.48,
+        "end": 30.05,
         "confidence": "whisper_rms"
       },
       {
         "id": "line-005",
         "index": 5,
         "role": "陆虞候",
-        "direction": "",
+        "direction": "压低",
         "text": "“这条计好么？”",
-        "start": 30.48,
-        "end": 33.9,
+        "start": 31.55,
+        "end": 32.7,
         "confidence": "whisper_rms"
       },
       {
-        "id": "line-006",
+        "id": "line-006a",
         "index": 6,
+        "role": "旁白",
+        "direction": "沉缓",
+        "text": "“差拨说，是他爬进墙去，",
+        "start": 33.48,
+        "end": 37.0,
+        "confidence": "whisper_rms"
+      },
+      {
+        "id": "line-006b",
+        "index": 6,
+        "role": "旁白",
+        "direction": "沉缓",
+        "text": "在四下草堆上点了十来个火把。”",
+        "start": 37.0,
+        "end": 41.4,
+        "confidence": "whisper_rms"
+      },
+      {
+        "id": "line-007",
+        "index": 7,
         "role": "富安",
-        "direction": "",
-        "text": "“林冲今番直吃我们对付了，高衙内这病必然好了。”",
-        "start": 33.9,
-        "end": 41.35,
-        "confidence": "whisper_rms"
-      },
-      {
-        "id": "line-007a",
-        "index": 7,
-        "role": "差拨",
-        "direction": "",
-        "text": "“小人直爬入墙里去，四下草堆上点了十来个火把，",
-        "start": 41.4,
-        "end": 48.392,
-        "confidence": "whisper_rms"
-      },
-      {
-        "id": "line-007b",
-        "index": 7,
-        "role": "差拨",
-        "direction": "",
-        "text": "待走那里去？”",
-        "start": 48.392,
-        "end": 50.52,
+        "direction": "谄媚",
+        "text": "“林冲今番直吃我们对付了。”",
+        "start": 43.56,
+        "end": 46.5,
         "confidence": "whisper_rms"
       },
       {
         "id": "line-008",
         "index": 8,
         "role": "陆虞候",
-        "direction": "",
+        "direction": "冷笑",
         "text": "“便逃得性命时，烧了大军草料场，也得个死罪。”",
-        "start": 50.52,
-        "end": 58.14,
+        "start": 47.15,
+        "end": 52.35,
         "confidence": "whisper_rms"
       },
       {
         "id": "line-009",
         "index": 9,
         "role": "林冲",
-        "direction": "",
+        "direction": "咬牙极低",
         "text": "“天可怜见林冲！”",
-        "start": 58.14,
-        "end": 61.56,
+        "start": 52.98,
+        "end": 56.22,
         "confidence": "whisper_rms"
       },
       {
         "id": "line-010",
         "index": 10,
         "role": "林冲",
-        "direction": "",
+        "direction": "大喝",
         "text": "“泼贼那里去！”",
-        "start": 61.56,
-        "end": 65.76,
+        "start": 56.22,
+        "end": 57.45,
         "confidence": "whisper_rms"
       },
       {
         "id": "line-011a",
         "index": 11,
         "role": "林冲",
-        "direction": "",
+        "direction": "刀搁脸上",
         "text": "“我自来又和你无甚么冤雠，你如何这等害我？",
-        "start": 65.8,
-        "end": 72.261,
+        "start": 58.6,
+        "end": 64.208,
         "confidence": "whisper_rms"
       },
       {
         "id": "line-011b",
         "index": 11,
         "role": "林冲",
-        "direction": "",
+        "direction": "刀搁脸上",
         "text": "正是杀人可恕，情理难容。”",
-        "start": 72.261,
-        "end": 76.26,
+        "start": 64.208,
+        "end": 67.68,
         "confidence": "whisper_rms"
       },
       {
         "id": "line-012",
         "index": 12,
         "role": "陆虞候",
-        "direction": "",
+        "direction": "告饶",
         "text": "“不干小人事，太尉差遣，不敢不来。”",
-        "start": 76.26,
-        "end": 81.8,
+        "start": 68.7,
+        "end": 72.84,
         "confidence": "whisper_rms"
       },
       {
         "id": "line-013a",
         "index": 13,
         "role": "林冲",
-        "direction": "",
+        "direction": "怒极",
         "text": "“奸贼！",
-        "start": 83.15,
-        "end": 84.284,
+        "start": 72.84,
+        "end": 73.966,
         "confidence": "whisper_rms"
       },
       {
         "id": "line-013b",
         "index": 13,
         "role": "林冲",
-        "direction": "",
+        "direction": "怒极",
         "text": "我与你自幼相交，今日倒来害我，怎不干你事？",
-        "start": 84.284,
-        "end": 90.236,
+        "start": 73.966,
+        "end": 79.879,
         "confidence": "whisper_rms"
       },
       {
         "id": "line-013c",
         "index": 13,
         "role": "林冲",
-        "direction": "",
+        "direction": "怒极",
         "text": "且吃我一刀！”",
-        "start": 90.236,
-        "end": 92.22,
+        "start": 79.879,
+        "end": 81.85,
         "confidence": "whisper_rms"
       },
       {
-        "id": "line-014a",
+        "id": "line-014",
         "index": 14,
         "role": "旁白",
-        "direction": "",
-        "text": "“三颗头结做一处，摆在山神面前。",
-        "start": 92.22,
-        "end": 96.374,
+        "direction": "沉缓",
+        "text": "“三颗头结做一处，摆在山神面前。”",
+        "start": 82.44,
+        "end": 85.9,
         "confidence": "whisper_rms"
       },
       {
-        "id": "line-014b",
-        "index": 14,
+        "id": "line-015",
+        "index": 15,
+        "role": "林冲",
+        "direction": "自嘲",
+        "text": "“我林冲，从不曾犯法。”",
+        "start": 86.75,
+        "end": 89.2,
+        "confidence": "whisper_rms"
+      },
+      {
+        "id": "line-016",
+        "index": 16,
+        "role": "林冲",
+        "direction": "空茫",
+        "text": "“如今杀人放火，天地之大，却没有我容身的地方。”",
+        "start": 90.35,
+        "end": 95.5,
+        "confidence": "whisper_rms"
+      },
+      {
+        "id": "line-017",
+        "index": 17,
+        "role": "林冲",
+        "direction": "仰头喝酒",
+        "text": "“都走了。老爷一个人，快活吃酒。”",
+        "start": 96.3,
+        "end": 100.44,
+        "confidence": "whisper_rms"
+      },
+      {
+        "id": "line-018",
+        "index": 18,
         "role": "旁白",
-        "direction": "",
-        "text": "他提了花枪，走进风雪里。”",
-        "start": 96.374,
-        "end": 99.75,
+        "direction": "沉缓收住",
+        "text": "“他提了花枪，走进风雪里。”",
+        "start": 101.0,
+        "end": 104.65,
         "confidence": "whisper_rms"
       }
     ],
@@ -2313,6 +2364,151 @@ window.DRAMA_DATA = {
         "foot_x": 864,
         "bottom_pad": 11,
         "file": "pose_linchong.png",
+        "has_alpha": true
+      },
+      "pose_chabo": {
+        "src": "/Users/longxiayuanbao/cola/outputs/水浒林教头风雪山神庙/raw/水浒-差拨-蹲地举火把.png",
+        "ops": [
+          "unwhite",
+          "despeckle",
+          "trim",
+          "puppet",
+          "trim"
+        ],
+        "orig_size": [
+          1688,
+          1900
+        ],
+        "size": [
+          1591,
+          1808
+        ],
+        "crop_box": [
+          52,
+          53,
+          1643,
+          1861
+        ],
+        "foot_y": 1796,
+        "foot_x": 883,
+        "bottom_pad": 11,
+        "file": "pose_chabo.png",
+        "has_alpha": true
+      },
+      "pose_fuan": {
+        "src": "/Users/longxiayuanbao/cola/outputs/水浒林教头风雪山神庙/raw/水浒-富安-弓背谄笑.png",
+        "ops": [
+          "unwhite",
+          "despeckle",
+          "trim",
+          "puppet",
+          "trim"
+        ],
+        "orig_size": [
+          1482,
+          2040
+        ],
+        "size": [
+          1381,
+          1951
+        ],
+        "crop_box": [
+          53,
+          53,
+          1434,
+          2004
+        ],
+        "foot_y": 1940,
+        "foot_x": 863,
+        "bottom_pad": 10,
+        "file": "pose_fuan.png",
+        "has_alpha": true
+      },
+      "pose_luyu": {
+        "src": "/Users/longxiayuanbao/cola/outputs/水浒林教头风雪山神庙/raw/水浒-陆虞候-惧而强硬-v6.png",
+        "ops": [
+          "unwhite",
+          "despeckle",
+          "trim",
+          "puppet",
+          "trim"
+        ],
+        "orig_size": [
+          1654,
+          2288
+        ],
+        "size": [
+          1549,
+          2199
+        ],
+        "crop_box": [
+          53,
+          53,
+          1602,
+          2252
+        ],
+        "foot_y": 2187,
+        "foot_x": 896,
+        "bottom_pad": 11,
+        "file": "pose_luyu.png",
+        "has_alpha": true
+      },
+      "pose_chabo_fallen": {
+        "src": "/Users/longxiayuanbao/cola/outputs/水浒林教头风雪山神庙/raw/水浒-差拨-倒在雪地.png",
+        "ops": [
+          "unwhite",
+          "despeckle",
+          "trim",
+          "puppet",
+          "trim"
+        ],
+        "orig_size": [
+          2474,
+          642
+        ],
+        "size": [
+          2377,
+          555
+        ],
+        "crop_box": [
+          53,
+          52,
+          2430,
+          607
+        ],
+        "foot_y": 543,
+        "foot_x": 885,
+        "bottom_pad": 11,
+        "file": "pose_chabo_fallen.png",
+        "has_alpha": true
+      },
+      "pose_fuan_fallen": {
+        "src": "/Users/longxiayuanbao/cola/outputs/水浒林教头风雪山神庙/raw/水浒-富安-仰倒雪地.png",
+        "ops": [
+          "unwhite",
+          "despeckle",
+          "trim",
+          "puppet",
+          "trim"
+        ],
+        "orig_size": [
+          2415,
+          897
+        ],
+        "size": [
+          2323,
+          807
+        ],
+        "crop_box": [
+          53,
+          53,
+          2376,
+          860
+        ],
+        "foot_y": 795,
+        "foot_x": 1889,
+        "bottom_pad": 11,
+        "file": "pose_fuan_fallen.png",
         "has_alpha": true
       },
       "pose_three": {
