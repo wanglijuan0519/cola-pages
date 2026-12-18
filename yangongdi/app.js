@@ -449,18 +449,20 @@ function buildHills(radius, baseH, seed, color, yBase = -1) {
   const g = new THREE.BufferGeometry();
   g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
   g.setIndex(idx);
-  const m = new THREE.Mesh(g, new THREE.MeshBasicMaterial({ color, side: THREE.DoubleSide, fog: true }));
+  const m = new THREE.Mesh(g, new THREE.MeshBasicMaterial({ color, side: THREE.DoubleSide, fog: false }));
   scene.add(m);
   return m;
 }
-buildHills(900, 150, 7, 0x8fa09b);
-buildHills(620, 92, 19, 0x7d918b);
-buildHills(430, 52, 31, 0x6c827b);
+// 由远及近：越远越淡、偏青灰；近山浓一点、带绿
+buildHills(1150, 190, 53, 0xa7b6b8);
+buildHills(900, 150, 7, 0x93a5a6);
+buildHills(640, 96, 19, 0x7f9592);
+buildHills(450, 54, 31, 0x69837c);
 
 // 远处山上的塔影（法喜/雷峰意象，雾里只有个轮廓）
 {
   const tower = new THREE.Group();
-  const mat = new THREE.MeshBasicMaterial({ color: 0x5a6a68, fog: true });
+  const mat = new THREE.MeshBasicMaterial({ color: 0x63767a, fog: false });
   for (let i = 0; i < 5; i++) {
     const rr = 5.2 - i * 0.65, hh = 5.4;
     const body = new THREE.Mesh(new THREE.CylinderGeometry(rr * 0.72, rr, hh, 8), mat);
@@ -858,6 +860,149 @@ const boat = new THREE.Group();
   scene.add(boat);
 }
 
+/* ---------- 湖上：画舫 · 手划船 · 三潭印月石塔 ---------- */
+const matHull = new THREE.MeshStandardMaterial({ color: 0x4a3524, roughness: .88 });
+const matHullWarm = new THREE.MeshStandardMaterial({ color: 0x6b452b, roughness: .86 });
+const matShed = new THREE.MeshStandardMaterial({ color: 0x9a8a5e, roughness: .95 });      // 乌篷竹席
+const matClothBoat = new THREE.MeshStandardMaterial({ color: 0x2f3a3c, roughness: .95 });
+const matLacquer = new THREE.MeshStandardMaterial({ color: 0x8e2d22, roughness: .7 });
+const matWallCream = new THREE.MeshStandardMaterial({ color: 0xe3d8bd, roughness: .9 });
+const matLanternRed = new THREE.MeshStandardMaterial({ color: 0xd0402c, emissive: 0x8c2112, emissiveIntensity: .9, roughness: .6 });
+const matStonePale = new THREE.MeshStandardMaterial({ color: 0xd9d3c5, roughness: .95 });
+const matTile = new THREE.MeshStandardMaterial({ color: 0x3f3a35, roughness: .85 });   // 画舫瓦顶
+
+function lakePoint(u, side, dist) {
+  const p = pathPoint(u), l = pathLeft(u);
+  return new THREE.Vector3(p.x + l.x * side * dist, WATER_Y, p.z + l.z * side * dist);
+}
+
+// 手划船：一条木船、一顶乌篷、一个戴斗笠的船夫支着桨
+function makeRowboat() {
+  const g = new THREE.Group();
+  const hull = new THREE.Mesh(new THREE.BoxGeometry(4.0, 0.5, 1.2), matHull);
+  hull.position.y = 0.14; g.add(hull);
+  for (const s of [1, -1]) {
+    const tip = new THREE.Mesh(new THREE.ConeGeometry(0.6, 1.3, 4), matHull);
+    tip.rotation.set(0, Math.PI / 4, s > 0 ? -Math.PI / 2 : Math.PI / 2);
+    tip.position.set(s * 2.62, 0.18, 0);
+    g.add(tip);
+  }
+  // 乌篷
+  const canopy = new THREE.Mesh(new THREE.SphereGeometry(0.66, 10, 6, 0, Math.PI * 2, 0, Math.PI / 2), matShed);
+  canopy.scale.set(1.35, 0.82, 0.95);
+  canopy.position.set(-0.72, 0.40, 0);
+  g.add(canopy);
+  // 船夫
+  const body = new THREE.Mesh(new THREE.CylinderGeometry(0.15, 0.2, 0.6, 8), matClothBoat);
+  body.position.set(1.28, 0.62, 0); g.add(body);
+  const head = new THREE.Mesh(new THREE.SphereGeometry(0.13, 8, 6), matShed);
+  head.position.set(1.28, 1.0, 0); g.add(head);
+  const hat = new THREE.Mesh(new THREE.ConeGeometry(0.3, 0.15, 10), matShed);
+  hat.position.set(1.28, 1.1, 0); g.add(hat);
+  // 桨
+  const oar = new THREE.Mesh(new THREE.BoxGeometry(0.05, 0.05, 1.9), matHullWarm);
+  oar.position.set(1.15, 0.42, -0.78); oar.rotation.x = 0.55; g.add(oar);
+  return g;
+}
+
+// 画舫：两层舱、挑檐、红柱、红灯笼
+function makeHuafang() {
+  const g = new THREE.Group();
+  const hull = new THREE.Mesh(new THREE.BoxGeometry(10, 0.9, 3.1), matHull);
+  hull.position.y = 0.3; g.add(hull);
+  for (const s of [1, -1]) {
+    const tip = new THREE.Mesh(new THREE.ConeGeometry(1.55, 2.4, 4), matHull);
+    tip.rotation.set(0, Math.PI / 4, s > 0 ? -Math.PI / 2 : Math.PI / 2);
+    tip.position.set(s * 6.1, 0.3, 0);
+    tip.scale.set(1, 1, 0.72);
+    g.add(tip);
+  }
+  // 一层舱
+  const cabin1 = new THREE.Mesh(new THREE.BoxGeometry(6.2, 1.6, 2.45), matWallCream);
+  cabin1.position.set(-0.5, 1.5, 0); g.add(cabin1);
+  // 红柱
+  for (const x of [-3.5, -1.7, 0.3, 2.3]) for (const z of [-1.25, 1.25]) {
+    const col = new THREE.Mesh(new THREE.BoxGeometry(0.2, 1.62, 0.2), matLacquer);
+    col.position.set(x, 1.5, z); g.add(col);
+  }
+  // 一层檐
+  const eave1 = new THREE.Mesh(new THREE.ConeGeometry(2.6, 1.05, 4), matTile);
+  eave1.rotation.y = Math.PI / 4; eave1.scale.set(2.15, 1, 1.2);
+  eave1.position.set(-0.5, 2.9, 0); g.add(eave1);
+  // 二层舱
+  const cabin2 = new THREE.Mesh(new THREE.BoxGeometry(3.5, 1.1, 1.65), matWallCream);
+  cabin2.position.set(-0.5, 3.8, 0); g.add(cabin2);
+  const eave2 = new THREE.Mesh(new THREE.ConeGeometry(1.95, 0.92, 4), matTile);
+  eave2.rotation.y = Math.PI / 4; eave2.scale.set(1.85, 1, 1.0);
+  eave2.position.set(-0.5, 4.8, 0); g.add(eave2);
+  // 红灯笼
+  for (const [lx, lz] of [[3.3, -1.36], [3.3, 1.36], [-4.3, -1.36], [-4.3, 1.36]]) {
+    const lan = new THREE.Mesh(new THREE.SphereGeometry(0.22, 10, 8), matLanternRed);
+    lan.scale.y = 1.25; lan.position.set(lx, 2.1, lz); g.add(lan);
+  }
+  return g;
+}
+
+// 三潭印月的那三座石塔
+function makeStonePagoda() {
+  const g = new THREE.Group();
+  const base = new THREE.Mesh(new THREE.CylinderGeometry(0.42, 0.5, 0.5, 12), matStonePale);
+  base.position.y = 0.12; g.add(base);
+  const belly = new THREE.Mesh(new THREE.SphereGeometry(0.52, 14, 10), matStonePale);
+  belly.scale.set(1, 0.95, 1); belly.position.y = 0.72; g.add(belly);
+  const neck = new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.3, 0.16, 12), matStonePale);
+  neck.position.y = 1.2; g.add(neck);
+  const cap = new THREE.Mesh(new THREE.ConeGeometry(0.5, 0.4, 14), matStonePale);
+  cap.position.y = 1.46; g.add(cap);
+  const knob = new THREE.Mesh(new THREE.SphereGeometry(0.11, 8, 6), matStonePale);
+  knob.position.y = 1.74; g.add(knob);
+  return g;
+}
+
+const lakeMovers = [];
+function addLakeMover(obj, base, dir, span, speed, phase) {
+  const d = dir.clone().normalize();
+  obj.position.copy(base);
+  obj.rotation.y = Math.atan2(-d.z, d.x);
+  scene.add(obj);
+  // 石塔不动
+  if (span > 0) lakeMovers.push({ obj, base: base.clone(), dir: d, span, speed, phase, yaw: obj.rotation.y });
+}
+
+{
+  // 画舫：走在前面那片水上，慢慢来去
+  addLakeMover(makeHuafang(), lakePoint(0.46, -1, 44), new THREE.Vector3(0.95, 0, 0.3), 20, 0.030, 0.4);
+  // 手划船：沿路撒开，一左一右，走一段总能看见一两条
+  const rob = (u, side, dist, span, speed, phase) =>
+    addLakeMover(makeRowboat(), lakePoint(u, side, dist), new THREE.Vector3(0.8, 0, 0.6), span, speed, phase);
+  rob(0.10, 1, 19, 6, 0.06, 1.2);
+  rob(0.33, -1, 22, 7, 0.05, 2.6);
+  rob(0.52, 1, 20, 6, 0.07, 0.2);
+  rob(0.72, -1, 24, 7, 0.055, 3.4);
+  rob(0.88, 1, 21, 6, 0.065, 4.1);
+  // 三潭印月：三座石塔，成个三角立在水上
+  const c = lakePoint(0.60, -1, 38);
+  const offs = [[-6, -8], [16, -12], [4, 14]];
+  for (const [dx, dz] of offs) {
+    const st = makeStonePagoda();
+    st.position.set(c.x + dx, WATER_Y, c.z + dz);
+    st.rotation.y = rnd() * 3;
+    scene.add(st);
+    window.__stoneObjs = (window.__stoneObjs || []).concat([st]);
+  }
+}
+window.__lakeObjs = lakeMovers.map((m) => m.obj);
+window.__camera = camera;
+
+function updateLake(t) {
+  for (const m of lakeMovers) {
+    const k = Math.sin(t * m.speed + m.phase) * m.span;
+    m.obj.position.set(m.base.x + m.dir.x * k, WATER_Y + Math.sin(t * 0.8 + m.phase) * 0.035, m.base.z + m.dir.z * k);
+    m.obj.rotation.y = m.yaw + Math.sin(t * m.speed * 0.6 + m.phase) * 0.09;
+    m.obj.rotation.z = Math.sin(t * 0.72 + m.phase) * 0.02;
+  }
+}
+
 /* ---------- 相机与行走 ---------- */
 const keys = {};
 const state = {
@@ -997,6 +1142,7 @@ function tick() {
   boat.position.y = WATER_Y + Math.sin(elapsedTime * 0.9) * 0.035;
   boat.rotation.z = Math.sin(elapsedTime * 0.7) * 0.02;
   boat.rotation.y = -0.12;
+  updateLake(elapsedTime);
 
   renderScene();
   requestAnimationFrame(tick);
@@ -1012,6 +1158,7 @@ if (FROZEN !== null) {
   updateSun();
   if (waterMat) waterMat.uniforms.time.value = FROZEN;
   boat.position.x = -66 + ((FROZEN * 0.9) % 92);
+  updateLake(FROZEN);
   renderScene();
   const gl = renderer.getContext();
   const px = new Uint8Array(4 * 200 * 200);
