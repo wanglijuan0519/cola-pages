@@ -873,9 +873,9 @@ const state = {
   lastY: 0,
   idle: 0,
 };
-const WALK_SPEED = 1.28;   // 人走路的速度，m/s
-const STROLL_SPEED = 1.1;  // 空格自动散步
-const FAST_SPEED = 2.6;    // 按住 Shift 走快点
+const WALK_SPEED = 0.64;   // 人走路的速度，m/s
+const STROLL_SPEED = 0.55; // 空格自动散步
+const FAST_SPEED = 1.35;   // 按住 Shift 走快点
 
 function applyCamera(t) {
   const u = clamp(state.u, 0, 1);
@@ -910,10 +910,10 @@ function step(dt) {
   state.speed += (target - state.speed) * (1 - Math.exp(-dt * 3.4));
   if (Math.abs(state.speed) > 0.002) {
     state.u += (state.speed * dt) / LEN;
-    state.bob += state.speed * dt * 4.5;   // 一步约 0.7 米
+    state.bob += state.speed * dt * 4.5;   // 相位随走过的路程累积
   }
   // pathLeft 指向行进方向的左手边，所以 A/← 是 lat 增大（向左）
-  const side = keys['shift'] ? 1.9 : 1.15;
+  const side = keys['shift'] ? 1.0 : 0.62;
   if (keys['a'] || keys['arrowleft']) state.lat += side * dt;
   if (keys['d'] || keys['arrowright']) state.lat -= side * dt;
   state.lat = clamp(state.lat, -2.45, 2.45);
