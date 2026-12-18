@@ -628,6 +628,16 @@ makeInstanced(trunkGeo, barkMat, trunkData);
 makeInstanced(clumpGeo, leafMat, clumpData);
 makeInstanced(strandGeo, strandMat, strandData);
 makeInstanced(coneGeo, leafMat, coneData);
+window.__stats = {
+  trees: trees.length,
+  trunks: trunkData.length,
+  canopyClumps: clumpData.length,
+  willowStrands: strandData.length,
+  redwoods: coneData.length,
+  railPosts: postMatrices.length,
+  pathLengthM: LEN,
+  bridges: BRIDGES.map((b) => b.name),
+};
 
 /* ---------- 湖上的小船 ---------- */
 const boat = new THREE.Group();
