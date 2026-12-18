@@ -1018,7 +1018,7 @@ const state = {
   lastY: 0,
   idle: 0,
 };
-let pace = 0.32;           // 当前步速，m/s。右下角滑块可调（默认约 0.3，慢慢逛）
+let pace = 0.64;           // 当前步速，m/s。右下角滑块可调
 const PACE_MIN = 0.08, PACE_MAX = 2.6;
 
 function applyCamera(t) {
