@@ -865,20 +865,25 @@ const state = {
   lat: 0,
   lookYaw: 0,
   lookPitch: 0.01,
-  auto: 1,
+  auto: 0,
+  speed: 0,
+  bob: 0,
   dragging: false,
   lastX: 0,
   lastY: 0,
   idle: 0,
 };
-const BASE_SPEED = 3.25; // m/s
+const WALK_SPEED = 1.28;   // 人走路的速度，m/s
+const STROLL_SPEED = 1.1;  // 空格自动散步
+const FAST_SPEED = 2.6;    // 按住 Shift 走快点
 
 function applyCamera(t) {
   const u = clamp(state.u, 0, 1);
   const p = pathPoint(u);
   const l = pathLeft(u);
   const tg = pathTangent(u);
-  camera.position.set(p.x + l.x * state.lat, p.y + 1.62, p.z + l.z * state.lat);
+  const camY = 1.62 + Math.sin(state.bob) * 0.016 * Math.min(1, Math.abs(state.speed) / WALK_SPEED);
+  camera.position.set(p.x + l.x * state.lat, p.y + camY, p.z + l.z * state.lat);
   // 默认朝前，可加用户偏转
   const baseYaw = Math.atan2(-tg.x, -tg.z);
   camera.rotation.order = 'YXZ';
@@ -896,13 +901,21 @@ function updateSun() {
 }
 
 function step(dt) {
-  const moving = keys['w'] || keys['arrowup'] ? 1.7 : (keys['s'] || keys['arrowdown'] ? 0 : 1);
-  const shift = keys['shift'] ? 1.8 : 1;
-  const sp = BASE_SPEED * (state.auto ? moving : 0) * shift;
-  if (sp !== 0) state.u += (sp * dt) / LEN;
+  // 按住 W 才走，松开就停；空格 = 自己慢慢散步
+  let target = 0;
+  if (keys['w'] || keys['arrowup']) target = keys['shift'] ? FAST_SPEED : WALK_SPEED;
+  else if (keys['s'] || keys['arrowdown']) target = -WALK_SPEED * 0.7;
+  else if (state.auto) target = STROLL_SPEED;
+  // 起步、停下都有一点缓劲，不像推土机
+  state.speed += (target - state.speed) * (1 - Math.exp(-dt * 3.4));
+  if (Math.abs(state.speed) > 0.002) {
+    state.u += (state.speed * dt) / LEN;
+    state.bob += state.speed * dt * 4.5;   // 一步约 0.7 米
+  }
   // pathLeft 指向行进方向的左手边，所以 A/← 是 lat 增大（向左）
-  if (keys['a'] || keys['arrowleft']) state.lat += 2.6 * dt;
-  if (keys['d'] || keys['arrowright']) state.lat -= 2.6 * dt;
+  const side = keys['shift'] ? 1.9 : 1.15;
+  if (keys['a'] || keys['arrowleft']) state.lat += side * dt;
+  if (keys['d'] || keys['arrowright']) state.lat -= side * dt;
   state.lat = clamp(state.lat, -2.45, 2.45);
   if (state.u > 1) state.u = 0.004;
 
@@ -965,6 +978,7 @@ function tick() {
   applyCamera(elapsedTime);
   updateSun();
   if (waterMat) waterMat.uniforms.time.value = elapsedTime;
+  window.__state = state;
 
   // 小船
   boat.position.x = -66 + ((elapsedTime * 0.9) % 92);
