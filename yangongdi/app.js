@@ -707,8 +707,9 @@ function step(dt) {
   const shift = keys['shift'] ? 1.8 : 1;
   const sp = BASE_SPEED * (state.auto ? moving : 0) * shift;
   if (sp !== 0) state.u += (sp * dt) / LEN;
-  if (keys['a'] || keys['arrowleft']) state.lat -= 2.6 * dt;
-  if (keys['d'] || keys['arrowright']) state.lat += 2.6 * dt;
+  // pathLeft 指向行进方向的左手边，所以 A/← 是 lat 增大（向左）
+  if (keys['a'] || keys['arrowleft']) state.lat += 2.6 * dt;
+  if (keys['d'] || keys['arrowright']) state.lat -= 2.6 * dt;
   state.lat = clamp(state.lat, -2.45, 2.45);
   if (state.u > 1) state.u = 0.004;
 
