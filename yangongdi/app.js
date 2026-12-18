@@ -707,17 +707,27 @@ for (const tr of trees) {
   const sc = tr.s;
 
   if (tr.type === 'redwood') {
-    const h = 10.5 * sc;
+    // 水杉：高直细干 + 一座窄窄的锥形羽冠（秋里铁锈红），跟别的树一样用叶团堆
+    const h = 8.6 * sc;
     dummy.position.set(bx, by, bz);
     dummy.rotation.set(0, tr.yaw, 0);
-    dummy.scale.set(1.15 * sc, h, 1.15 * sc);
+    dummy.scale.set(0.62 * sc, h, 0.62 * sc);
     dummy.updateMatrix();
-    coneData.push({ m: dummy.matrix.clone(), c: randLeaf('redwood') });
-    dummy.position.set(bx, by, bz);
-    dummy.rotation.set(0, tr.yaw, 0);
-    dummy.scale.set(0.85 * sc, 1.4 * sc, 0.85 * sc);
-    dummy.updateMatrix();
-    trunkData.push({ m: dummy.matrix.clone(), c: new THREE.Color(0x6b5c4c) });
+    trunkData.push({ m: dummy.matrix.clone(), c: new THREE.Color(0xc2a68c) });
+    const crownBase = by + h * 0.34, crownTop = by + h + 5.4 * sc;
+    const n = 30;
+    for (let k = 0; k < n; k++) {
+      const f = Math.pow(k / (n - 1), 0.85);       // 0 在冠底，1 在梢头
+      const y = lerp(crownBase, crownTop, f);
+      const rad = lerp(2.1, 0.35, f) * sc;
+      const a = rnd() * Math.PI * 2, rr = Math.sqrt(rnd()) * rad;
+      dummy.position.set(bx + Math.cos(a) * rr, y, bz + Math.sin(a) * rr);
+      dummy.rotation.set(rnd() * 3, rnd() * 3, rnd() * 3);
+      const q = lerp(0.95, 0.45, f) * sc * rand(0.85, 1.15);
+      dummy.scale.set(q * rand(0.9, 1.15), q * rand(0.8, 1.0), q * rand(0.9, 1.15));
+      dummy.updateMatrix();
+      clumpData.push({ m: dummy.matrix.clone(), c: randLeaf('redwood', rand(0.85, 1.0)) });
+    }
     continue;
   }
 
@@ -818,7 +828,7 @@ function makeInstanced(geo, mat, data, uniformColor = null) {
 makeInstanced(trunkGeo, barkMat, trunkData);
 makeInstanced(clumpGeo, leafMat, clumpData);
 makeInstanced(strandGeo, strandMat, strandData);
-makeInstanced(coneGeo, leafMat, coneData);
+if (coneData.length) makeInstanced(coneGeo, leafMat, coneData);
 makeInstanced(branchGeo, barkMat, branchData);
 makeInstanced(trunkGeo, washMat, washData);
 window.__stats = {
@@ -993,6 +1003,7 @@ function addLakeMover(obj, base, dir, span, speed, phase) {
 }
 window.__lakeObjs = lakeMovers.map((m) => m.obj);
 window.__camera = camera;
+window.__scene = scene;
 
 function updateLake(t) {
   for (const m of lakeMovers) {
@@ -1010,6 +1021,8 @@ const state = {
   lat: 0,
   lookYaw: 0,
   lookPitch: 0.01,
+  tgtYaw: 0,
+  tgtPitch: 0.01,
   auto: 0,
   speed: 0,
   bob: 0,
@@ -1026,7 +1039,7 @@ function applyCamera(t) {
   const p = pathPoint(u);
   const l = pathLeft(u);
   const tg = pathTangent(u);
-  const camY = 1.62 + Math.sin(state.bob) * 0.016 * Math.min(1, Math.abs(state.speed) / Math.max(pace, 0.001));
+  const camY = 1.62;
   camera.position.set(p.x + l.x * state.lat, p.y + camY, p.z + l.z * state.lat);
   // 默认朝前，可加用户偏转
   const baseYaw = Math.atan2(-tg.x, -tg.z);
@@ -1054,7 +1067,6 @@ function step(dt) {
   state.speed += (target - state.speed) * (1 - Math.exp(-dt * 3.4));
   if (Math.abs(state.speed) > 0.002) {
     state.u += (state.speed * dt) / LEN;
-    state.bob += state.speed * dt * 4.5;   // 相位随走过的路程累积
   }
   // pathLeft 指向行进方向的左手边，所以 A/← 是 lat 增大（向左）
   const side = Math.min(pace * 1.4, 1.4);
@@ -1063,15 +1075,10 @@ function step(dt) {
   state.lat = clamp(state.lat, -2.45, 2.45);
   if (state.u > 1) state.u = 0.004;
 
-  // 松手后视线慢慢回正
-  if (!state.dragging) {
-    state.idle += dt;
-    if (state.idle > 2.2) {
-      const k = 1 - Math.exp(-dt * 0.9);
-      state.lookYaw = lerp(state.lookYaw, Math.sin(elapsedTime * 0.12) * 0.06, k);
-      state.lookPitch = lerp(state.lookPitch, 0.015, k);
-    }
-  }
+  // 视线：鼠标给的目标角度 → 实际角度跟上去（阻尼一点的，手抖不会晃）
+  const k = 1 - Math.exp(-dt * 16);
+  state.lookYaw += (state.tgtYaw - state.lookYaw) * k;
+  state.lookPitch += (state.tgtPitch - state.lookPitch) * k;
 }
 
 /* ---------- 交互 ---------- */
@@ -1085,11 +1092,10 @@ el.addEventListener('pointermove', (e) => {
   if (!state.dragging) return;
   const dx = e.clientX - state.lastX, dy = e.clientY - state.lastY;
   state.lastX = e.clientX; state.lastY = e.clientY;
-  state.lookYaw -= dx * 0.0028;
-  state.lookPitch = clamp(state.lookPitch - dy * 0.0022, -0.55, 0.55);
-  state.idle = 0;
+  state.tgtYaw -= dx * 0.0012;
+  state.tgtPitch = clamp(state.tgtPitch - dy * 0.0010, -0.55, 0.55);
 });
-el.addEventListener('pointerup', (e) => { state.dragging = false; state.idle = 0; try { el.releasePointerCapture(e.pointerId); } catch (_) {} });
+el.addEventListener('pointerup', (e) => { state.dragging = false; try { el.releasePointerCapture(e.pointerId); } catch (_) {} });
 el.addEventListener('pointercancel', () => { state.dragging = false; });
 
 window.addEventListener('keydown', (e) => {
@@ -1152,8 +1158,8 @@ function tick() {
 if (FROZEN !== null) {
   state.u = 0.008 + FROZEN * 0.011;
   if (params.has('lat')) state.lat = parseFloat(params.get('lat'));
-  if (params.has('yaw')) state.lookYaw = parseFloat(params.get('yaw'));
-  if (params.has('pitch')) state.lookPitch = parseFloat(params.get('pitch'));
+  if (params.has('yaw')) { state.lookYaw = parseFloat(params.get('yaw')); state.tgtYaw = state.lookYaw; }
+  if (params.has('pitch')) { state.lookPitch = parseFloat(params.get('pitch')); state.tgtPitch = state.lookPitch; }
   applyCamera(FROZEN);
   updateSun();
   if (waterMat) waterMat.uniforms.time.value = FROZEN;
