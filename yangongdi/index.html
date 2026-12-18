@@ -44,7 +44,15 @@
     position: fixed; inset: 0; background: #0b0805; pointer-events: none; opacity: 0;
     transition: opacity .6s linear;
   }
-  body.clean #title, body.clean #hint, body.clean #vignette, body.clean #grain { display: none; }
+  #pace {
+    position: fixed; right: max(22px, env(safe-area-inset-right)); bottom: max(64px, calc(env(safe-area-inset-bottom) + 40px));
+    display: flex; align-items: center; gap: 10px; color: #f2ead9; font-size: 12px; letter-spacing: .1em;
+    text-shadow: 0 1px 10px rgba(0,0,0,.55); opacity: .62; transition: opacity .3s ease;
+  }
+  #pace:hover { opacity: 1; }
+  #pace input[type=range] { width: 132px; accent-color: #e8c98a; background: transparent; }
+  #paceVal { min-width: 2.6em; text-align: right; font-variant-numeric: tabular-nums; }
+  body.clean #title, body.clean #hint, body.clean #pace, body.clean #vignette, body.clean #grain { display: none; }
 </style>
 </head>
 <body>
@@ -57,6 +65,7 @@
   <p>一个秋日的下午 · 六桥烟水</p>
 </div>
 <div id="hint">按住 W 慢慢往前走 · 空格 自动散步 · 拖动看两边</div>
+<div id="pace"><span>步速</span><input id="paceSlider" type="range" min="0.08" max="2.6" step="0.02" value="0.32" /><span id="paceVal">0.32</span></div>
 <script type="module" src="./app.js"></script>
 </body>
 </html>

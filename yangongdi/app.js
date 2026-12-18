@@ -873,16 +873,15 @@ const state = {
   lastY: 0,
   idle: 0,
 };
-const WALK_SPEED = 0.64;   // 人走路的速度，m/s
-const STROLL_SPEED = 0.55; // 空格自动散步
-const FAST_SPEED = 1.35;   // 按住 Shift 走快点
+let pace = 0.32;           // 当前步速，m/s。右下角滑块可调（默认约 0.3，慢慢逛）
+const PACE_MIN = 0.08, PACE_MAX = 2.6;
 
 function applyCamera(t) {
   const u = clamp(state.u, 0, 1);
   const p = pathPoint(u);
   const l = pathLeft(u);
   const tg = pathTangent(u);
-  const camY = 1.62 + Math.sin(state.bob) * 0.016 * Math.min(1, Math.abs(state.speed) / WALK_SPEED);
+  const camY = 1.62 + Math.sin(state.bob) * 0.016 * Math.min(1, Math.abs(state.speed) / Math.max(pace, 0.001));
   camera.position.set(p.x + l.x * state.lat, p.y + camY, p.z + l.z * state.lat);
   // 默认朝前，可加用户偏转
   const baseYaw = Math.atan2(-tg.x, -tg.z);
@@ -903,9 +902,9 @@ function updateSun() {
 function step(dt) {
   // 按住 W 才走，松开就停；空格 = 自己慢慢散步
   let target = 0;
-  if (keys['w'] || keys['arrowup']) target = keys['shift'] ? FAST_SPEED : WALK_SPEED;
-  else if (keys['s'] || keys['arrowdown']) target = -WALK_SPEED * 0.7;
-  else if (state.auto) target = STROLL_SPEED;
+  if (keys['w'] || keys['arrowup']) target = keys['shift'] ? Math.min(pace * 2.2, PACE_MAX) : pace;
+  else if (keys['s'] || keys['arrowdown']) target = -pace * 0.7;
+  else if (state.auto) target = pace * 0.85;
   // 起步、停下都有一点缓劲，不像推土机
   state.speed += (target - state.speed) * (1 - Math.exp(-dt * 3.4));
   if (Math.abs(state.speed) > 0.002) {
@@ -913,7 +912,7 @@ function step(dt) {
     state.bob += state.speed * dt * 4.5;   // 相位随走过的路程累积
   }
   // pathLeft 指向行进方向的左手边，所以 A/← 是 lat 增大（向左）
-  const side = keys['shift'] ? 1.0 : 0.62;
+  const side = Math.min(pace * 1.4, 1.4);
   if (keys['a'] || keys['arrowleft']) state.lat += side * dt;
   if (keys['d'] || keys['arrowright']) state.lat -= side * dt;
   state.lat = clamp(state.lat, -2.45, 2.45);
@@ -955,6 +954,19 @@ window.addEventListener('keydown', (e) => {
   if (k.startsWith('arrow')) e.preventDefault();
 });
 window.addEventListener('keyup', (e) => { keys[e.key.toLowerCase()] = false; });
+
+// 步速滑块：拖到哪儿就是多少米每秒
+const paceEl = document.getElementById('paceSlider');
+const paceVal = document.getElementById('paceVal');
+if (paceEl) {
+  const syncPace = () => {
+    const v = parseFloat(paceEl.value);
+    if (isFinite(v)) pace = clamp(v, PACE_MIN, PACE_MAX);
+    if (paceVal) paceVal.textContent = pace.toFixed(2);
+  };
+  paceEl.addEventListener('input', syncPace);
+  syncPace();
+}
 window.addEventListener('blur', () => { for (const k in keys) keys[k] = false; });
 
 /* ---------- 主循环 ---------- */
@@ -978,7 +990,7 @@ function tick() {
   applyCamera(elapsedTime);
   updateSun();
   if (waterMat) waterMat.uniforms.time.value = elapsedTime;
-  window.__state = state;
+  window.__state = state; window.__pace = pace;
 
   // 小船
   boat.position.x = -66 + ((elapsedTime * 0.9) % 92);
