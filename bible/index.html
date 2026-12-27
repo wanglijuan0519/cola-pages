@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="theme-color" content="#FDF6EC">
+<meta http-equiv="Cache-Control" content="no-cache">
+<meta http-equiv="Pragma" content="no-cache">
 <title>睡前听书 · 第一夜</title>
 <link rel="icon" href="data:,">
 <style>
@@ -164,7 +166,7 @@
   <div class="text" id="text"></div>
 
   <audio id="audio" preload="metadata"></audio>
-  <script src="episodes.js"></script>
+  <script>document.write('<script src="episodes.js?t='+Date.now()+'"><\/script>');</script>
   <script>
   (function(){
     const eps = window.EPISODES || [];
