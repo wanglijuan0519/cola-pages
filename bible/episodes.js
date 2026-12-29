@@ -685,5 +685,250 @@ window.EPISODES = [
     "end": 191.5
    }
   ]
+ },
+ {
+  "id": "night-04",
+  "title": "第四夜",
+  "titleEn": "Fourth Night",
+  "ref": "创世记 · 第四章",
+  "refEn": "Genesis · Chapter 4",
+  "audio": "audio/night-04.mp3",
+  "duration": 191.76,
+  "units": [
+   {
+    "en": "Genesis, chapter four.",
+    "zh": "创世记 第四章",
+    "start": 0.48,
+    "end": 2.58
+   },
+   {
+    "en": "And Adam knew Eve his wife;",
+    "zh": "有一日，那人和他妻子夏娃同房，夏娃就怀孕，生了该隐【就是得的意思】，便说：",
+    "start": 2.58,
+    "end": 4.32
+   },
+   {
+    "en": "and she conceived, and bare Cain, and said, I have gotten a man from the LORD.",
+    "zh": "耶和华使我得了一个男子。",
+    "start": 4.32,
+    "end": 8.1
+   },
+   {
+    "en": "And she again bare his brother Abel. And Abel was a keeper of sheep, but Cain was a tiller of the ground.",
+    "zh": "又生了该隐的兄弟亚伯。亚伯是牧羊的；该隐是种地的。",
+    "start": 8.1,
+    "end": 14.46
+   },
+   {
+    "en": "And in process of time it came to pass, that Cain brought of the fruit of the ground an offering unto the LORD.",
+    "zh": "有一日，该隐拿地里的出产为供物献给耶和华；",
+    "start": 14.46,
+    "end": 19.68
+   },
+   {
+    "en": "And Abel, he also brought of the firstlings of his flock and of the fat thereof.",
+    "zh": "亚伯也将他羊群中头生的和羊的脂油献上。",
+    "start": 19.68,
+    "end": 23.88
+   },
+   {
+    "en": "And the LORD had respect unto Abel and to his offering:",
+    "zh": "耶和华看中了亚伯和他的供物，",
+    "start": 23.88,
+    "end": 27.42
+   },
+   {
+    "en": "But unto Cain and to his offering he had not respect.",
+    "zh": "只是看不中该隐和他的供物。",
+    "start": 27.42,
+    "end": 30.36
+   },
+   {
+    "en": "And Cain was very wroth, and his countenance fell.",
+    "zh": "该隐就大大的发怒，变了脸色。",
+    "start": 30.36,
+    "end": 34.38
+   },
+   {
+    "en": "And the LORD said unto Cain, Why art thou wroth? and why is thy countenance fallen?",
+    "zh": "耶和华对该隐说：你为什么发怒呢？你为什么变了脸色呢？",
+    "start": 34.38,
+    "end": 39.6
+   },
+   {
+    "en": "If thou doest well, shalt thou not be accepted?",
+    "zh": "你若行得好，岂不蒙悦纳？",
+    "start": 39.6,
+    "end": 42.54
+   },
+   {
+    "en": "and if thou doest not well, sin lieth at the door.",
+    "zh": "你若行得不好，罪就伏在门前。",
+    "start": 42.54,
+    "end": 45.96
+   },
+   {
+    "en": "And unto thee shall be his desire, and thou shalt rule over him.",
+    "zh": "他必恋慕你，你却要制伏他。",
+    "start": 45.96,
+    "end": 50.16
+   },
+   {
+    "en": "And Cain talked with Abel his brother: and it came to pass, when they were in the field, that Cain rose up against Abel his brother, and slew him.",
+    "zh": "该隐与他兄弟亚伯说话；二人正在田间。该隐起来打他兄弟亚伯，把他杀了。",
+    "start": 50.16,
+    "end": 58.14
+   },
+   {
+    "en": "And the LORD said unto Cain, Where is Abel thy brother? And he said, I know not: Am I my brother’s keeper?",
+    "zh": "耶和华对该隐说：你兄弟亚伯在哪里？他说：我不知道！我岂是看守我兄弟的吗？",
+    "start": 58.14,
+    "end": 64.98
+   },
+   {
+    "en": "And he said, What hast thou done? the voice of thy brother’s blood crieth unto me from the ground.",
+    "zh": "耶和华说：你做了什么事呢？你兄弟的血有声音从地里向我哀告。",
+    "start": 64.98,
+    "end": 72.12
+   },
+   {
+    "en": "And now art thou cursed from the earth, which hath opened her mouth to receive thy brother’s blood from thy hand;",
+    "zh": "地开了口，从你手里接受你兄弟的血。现在你必从这地受咒诅。",
+    "start": 72.12,
+    "end": 77.64
+   },
+   {
+    "en": "When thou tillest the ground, it shall not henceforth yield unto thee her strength;",
+    "zh": "你种地，地不再给你效力；",
+    "start": 77.64,
+    "end": 81.78
+   },
+   {
+    "en": "a fugitive and a vagabond shalt thou be in the earth.",
+    "zh": "你必流离飘荡在地上。",
+    "start": 81.78,
+    "end": 85.08
+   },
+   {
+    "en": "And Cain said unto the LORD, My punishment is greater than I can bear.",
+    "zh": "该隐对耶和华说：我的刑罚太重，过于我所能当的。",
+    "start": 85.08,
+    "end": 90.6
+   },
+   {
+    "en": "Behold, thou hast driven me out this day from the face of the earth; and from thy face shall I be hid; and I shall be a fugitive and a vagabond in the earth; and it shall come to pass, that every one that findeth me shall slay me.",
+    "zh": "你如今赶逐我离开这地，以致不见你面；我必流离飘荡在地上，凡遇见我的必杀我。",
+    "start": 90.6,
+    "end": 103.26
+   },
+   {
+    "en": "And the LORD said unto him, Therefore whosoever slayeth Cain, vengeance shall be taken on him sevenfold. And the LORD set a mark upon Cain, lest any finding him should kill him.",
+    "zh": "耶和华对他说：凡杀该隐的，必遭报七倍。耶和华就给该隐立一个记号，免得人遇见他就杀他。",
+    "start": 103.26,
+    "end": 114.72
+   },
+   {
+    "en": "And Cain went out from the presence of the LORD, and dwelt in the land of Nod, on the east of Eden.",
+    "zh": "于是该隐离开耶和华的面，去住在伊甸东边挪得之地。",
+    "start": 114.72,
+    "end": 119.52
+   },
+   {
+    "en": "And Cain knew his wife; and she conceived, and bare Enoch: and he builded a city, and called the name of the city, after the name of his son, Enoch.",
+    "zh": "该隐与妻子同房，他妻子就怀孕，生了以诺。该隐建造了一座城，就按著他儿子的名将那城叫做以诺。",
+    "start": 119.52,
+    "end": 127.32
+   },
+   {
+    "en": "And unto Enoch was born Irad:",
+    "zh": "以诺生以拿；",
+    "start": 127.32,
+    "end": 129.36
+   },
+   {
+    "en": "and Irad begat Mehujael:",
+    "zh": "以拿生米户雅利；",
+    "start": 129.36,
+    "end": 131.04
+   },
+   {
+    "en": "and Mehujael begat Methusael:",
+    "zh": "米户雅利生玛土撒利；",
+    "start": 131.04,
+    "end": 132.72
+   },
+   {
+    "en": "and Methusael begat Lamech.",
+    "zh": "玛土撒利生拉麦。",
+    "start": 132.72,
+    "end": 134.7
+   },
+   {
+    "en": "And Lamech took unto him two wives:",
+    "zh": "拉麦娶了两个妻：",
+    "start": 134.7,
+    "end": 136.62
+   },
+   {
+    "en": "the name of the one was Adah, and the name of the other Zillah.",
+    "zh": "一个名叫亚大，一个名叫洗拉。",
+    "start": 136.62,
+    "end": 139.74
+   },
+   {
+    "en": "And Adah bare Jabal:",
+    "zh": "亚大生雅八；",
+    "start": 139.74,
+    "end": 141.36
+   },
+   {
+    "en": "he was the father of such as dwell in tents, and of such as have cattle.",
+    "zh": "雅八就是住帐棚、牧养牲畜之人的祖师。",
+    "start": 141.36,
+    "end": 145.26
+   },
+   {
+    "en": "And his brother’s name was Jubal:",
+    "zh": "雅八的兄弟名叫犹八；",
+    "start": 145.26,
+    "end": 147.12
+   },
+   {
+    "en": "he was the father of all such as handle the harp and organ.",
+    "zh": "他是一切弹琴吹箫之人的祖师。",
+    "start": 147.12,
+    "end": 150.36
+   },
+   {
+    "en": "And Zillah, she also bare Tubalcain, an instructer of every artificer in brass and iron: and the sister of Tubalcain was Naamah.",
+    "zh": "洗拉又生了土八该隐；他是打造各样铜铁利器的【或作：是铜匠铁匠的祖师】。土八该隐的妹子是拿玛。",
+    "start": 150.36,
+    "end": 158.34
+   },
+   {
+    "en": "And Lamech said unto his wives, Adah and Zillah, Hear my voice; ye wives of Lamech, hearken unto my speech: for I have slain a man to my wounding, and a young man to my hurt.",
+    "zh": "拉麦对他两个妻子说：亚大、洗拉，听我的声音；拉麦的妻子，细听我的话语：壮年人伤我，我把他杀了；少年人损我，我把他害了【或作我杀壮士却伤自己，我害幼童却损本身。】",
+    "start": 158.34,
+    "end": 169.5
+   },
+   {
+    "en": "If Cain shall be avenged sevenfold, truly Lamech seventy and sevenfold.",
+    "zh": "若杀该隐，遭报七倍，杀拉麦，必遭报七十七倍。",
+    "start": 169.5,
+    "end": 174.42
+   },
+   {
+    "en": "And Adam knew his wife again; and she bare a son, and called his name Seth: For God, said she, hath appointed me another seed instead of Abel, whom Cain slew.",
+    "zh": "亚当又与妻子同房，他就生了一个儿子，起名叫塞特，意思说：神另给我立了一个儿子代替亚伯，因为该隐杀了他。",
+    "start": 174.42,
+    "end": 184.44
+   },
+   {
+    "en": "And to Seth, to him also there was born a son; and he called his name Enos: then began men to call upon the name of the LORD.",
+    "zh": "塞特也生了一个儿子，起名叫以挪士。那时候，人才求告耶和华的名。",
+    "start": 184.44,
+    "end": 191.76
+   }
+  ]
  }
 ];
