@@ -930,5 +930,220 @@ window.EPISODES = [
     "end": 191.76
    }
   ]
+ },
+ {
+  "id": "night-05",
+  "title": "第五夜",
+  "titleEn": "Fifth Night",
+  "ref": "创世记 · 第五章",
+  "refEn": "Genesis · Chapter 5",
+  "audio": "audio/night-05.mp3",
+  "duration": 164.232,
+  "units": [
+   {
+    "en": "Genesis, chapter five.",
+    "zh": "创世记 第五章",
+    "start": 0.54,
+    "end": 2.46
+   },
+   {
+    "en": "This is the book of the generations of Adam.",
+    "zh": "亚当的后代记在下面。",
+    "start": 2.46,
+    "end": 5.28
+   },
+   {
+    "en": "In the day that God created man, in the likeness of God made he him;",
+    "zh": "（当神造人的日子，是照著自己的样式造的，",
+    "start": 5.28,
+    "end": 9.66
+   },
+   {
+    "en": "Male and female created he them; and blessed them, and called their name Adam, in the day when they were created.",
+    "zh": "并且造男造女。在他们被造的日子，神赐福给他们，称他们为人。）",
+    "start": 9.66,
+    "end": 16.44
+   },
+   {
+    "en": "And Adam lived an hundred and thirty years, and begat a son in his own likeness, after his image; and called his name Seth:",
+    "zh": "亚当活到一百三十岁，生了一个儿子，形像样式和自己相似，就给他起名叫塞特。",
+    "start": 16.44,
+    "end": 23.34
+   },
+   {
+    "en": "And the days of Adam after he had begotten Seth were eight hundred years: and he begat sons and daughters:",
+    "zh": "亚当生塞特之后，又在世八百年，并且生儿养女。",
+    "start": 23.34,
+    "end": 30.06
+   },
+   {
+    "en": "And all the days that Adam lived were nine hundred and thirty years: and he died.",
+    "zh": "亚当共活了九百三十岁就死了。",
+    "start": 30.06,
+    "end": 34.32
+   },
+   {
+    "en": "And Seth lived an hundred and five years, and begat Enos:",
+    "zh": "塞特活到一百零五岁，生了以挪士。",
+    "start": 34.32,
+    "end": 38.1
+   },
+   {
+    "en": "And Seth lived after he begat Enos eight hundred and seven years, and begat sons and daughters:",
+    "zh": "塞特生以挪士之后，又活了八百零七年，并且生儿养女。",
+    "start": 38.1,
+    "end": 43.86
+   },
+   {
+    "en": "And all the days of Seth were nine hundred and twelve years: and he died.",
+    "zh": "塞特共活了九百一十二岁就死了。",
+    "start": 43.86,
+    "end": 48
+   },
+   {
+    "en": "And Enos lived ninety years, and begat Cainan:",
+    "zh": "以挪士活到九十岁，生了该南。",
+    "start": 48,
+    "end": 51.3
+   },
+   {
+    "en": "And Enos lived after he begat Cainan eight hundred and fifteen years, and begat sons and daughters:",
+    "zh": "以挪士生该南之后，又活了八百一十五年，并且生儿养女。",
+    "start": 51.3,
+    "end": 57.36
+   },
+   {
+    "en": "And all the days of Enos were nine hundred and five years: and he died.",
+    "zh": "以挪士共活了九百零五岁就死了。",
+    "start": 57.36,
+    "end": 61.62
+   },
+   {
+    "en": "And Cainan lived seventy years, and begat Mahalaleel:",
+    "zh": "该南活到七十岁，生了玛勒列。",
+    "start": 61.62,
+    "end": 65.22
+   },
+   {
+    "en": "And Cainan lived after he begat Mahalaleel eight hundred and forty years, and begat sons and daughters:",
+    "zh": "该南生玛勒列之后，又活了八百四十年，并且生儿养女。",
+    "start": 65.22,
+    "end": 71.16
+   },
+   {
+    "en": "And all the days of Cainan were nine hundred and ten years: and he died.",
+    "zh": "该南共活了九百一十岁就死了。",
+    "start": 71.16,
+    "end": 75.36
+   },
+   {
+    "en": "And Mahalaleel lived sixty and five years, and begat Jared:",
+    "zh": "玛勒列活到六十五岁，生了雅列。",
+    "start": 75.36,
+    "end": 79.86
+   },
+   {
+    "en": "And Mahalaleel lived after he begat Jared eight hundred and thirty years, and begat sons and daughters:",
+    "zh": "玛勒列生雅列之后，又活了八百三十年，并且生儿养女。",
+    "start": 79.86,
+    "end": 85.68
+   },
+   {
+    "en": "And all the days of Mahalaleel were eight hundred ninety and five years: and he died.",
+    "zh": "玛勒列共活了八百九十五岁就死了。",
+    "start": 85.68,
+    "end": 91.14
+   },
+   {
+    "en": "And Jared lived an hundred sixty and two years, and he begat Enoch:",
+    "zh": "雅列活到一百六十二岁，生了以诺。",
+    "start": 91.14,
+    "end": 95.46
+   },
+   {
+    "en": "And Jared lived after he begat Enoch eight hundred years, and begat sons and daughters:",
+    "zh": "雅列生以诺之后，又活了八百年，并且生儿养女。",
+    "start": 95.46,
+    "end": 100.5
+   },
+   {
+    "en": "And all the days of Jared were nine hundred sixty and two years: and he died.",
+    "zh": "雅列共活了九百六十二岁就死了。",
+    "start": 100.5,
+    "end": 105
+   },
+   {
+    "en": "And Enoch lived sixty and five years, and begat Methuselah:",
+    "zh": "以诺活到六十五岁，生了玛土撒拉。",
+    "start": 105,
+    "end": 108.84
+   },
+   {
+    "en": "And Enoch walked with God after he begat Methuselah three hundred years, and begat sons and daughters:",
+    "zh": "以诺生玛土撒拉之后，与神同行三百年，并且生儿养女。",
+    "start": 108.84,
+    "end": 114.3
+   },
+   {
+    "en": "And all the days of Enoch were three hundred sixty and five years:",
+    "zh": "以诺共活了三百六十五岁。",
+    "start": 114.3,
+    "end": 118.02
+   },
+   {
+    "en": "And Enoch walked with God: and he was not; for God took him.",
+    "zh": "以诺与神同行，神将他取去，他就不在世了。",
+    "start": 118.02,
+    "end": 121.5
+   },
+   {
+    "en": "And Methuselah lived an hundred eighty and seven years, and begat Lamech:",
+    "zh": "玛土撒拉活到一百八十七岁，生了拉麦。",
+    "start": 121.5,
+    "end": 125.46
+   },
+   {
+    "en": "And Methuselah lived after he begat Lamech seven hundred eighty and two years, and begat sons and daughters:",
+    "zh": "玛土撒拉生拉麦之后，又活了七百八十二年，并且生儿养女。",
+    "start": 125.46,
+    "end": 131.22
+   },
+   {
+    "en": "And all the days of Methuselah were nine hundred sixty and nine years: and he died.",
+    "zh": "玛土撒拉共活了九百六十九岁就死了。",
+    "start": 131.22,
+    "end": 135.66
+   },
+   {
+    "en": "And Lamech lived an hundred eighty and two years, and begat a son:",
+    "zh": "拉麦活到一百八十二岁，生了一个儿子，",
+    "start": 135.66,
+    "end": 139.5
+   },
+   {
+    "en": "And he called his name Noah, saying, This same shall comfort us concerning our work and toil of our hands, because of the ground which the LORD hath cursed.",
+    "zh": "给他起名叫挪亚，说：这个儿子必为我们的操作和手中的劳苦安慰我们；这操作劳苦是因为耶和华咒诅地。",
+    "start": 139.5,
+    "end": 148.26
+   },
+   {
+    "en": "And Lamech lived after he begat Noah five hundred ninety and five years, and begat sons and daughters:",
+    "zh": "拉麦生挪亚之后，又活了五百九十五年，并且生儿养女。",
+    "start": 148.26,
+    "end": 154.74
+   },
+   {
+    "en": "And all the days of Lamech were seven hundred seventy and seven years: and he died.",
+    "zh": "拉麦共活了七百七十七岁就死了。",
+    "start": 154.74,
+    "end": 159.54
+   },
+   {
+    "en": "And Noah was five hundred years old: and Noah begat Shem, Ham, and Japheth.",
+    "zh": "挪亚五百岁生了闪、含、雅弗。",
+    "start": 159.54,
+    "end": 164.23
+   }
+  ]
  }
 ];
