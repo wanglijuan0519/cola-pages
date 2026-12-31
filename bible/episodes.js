@@ -1145,5 +1145,557 @@ window.EPISODES = [
     "end": 164.23
    }
   ]
+ },
+ {
+  "id": "night-06",
+  "title": "第六夜",
+  "titleEn": "Sixth Night",
+  "ref": "创世记 · 第六章",
+  "refEn": "Genesis · Chapter 6",
+  "audio": "audio/night-06.mp3",
+  "duration": 174.096,
+  "units": [
+   {
+    "en": "Genesis, chapter six.",
+    "zh": "创世记 第六章",
+    "start": 0.42,
+    "end": 2.82
+   },
+   {
+    "en": "And it came to pass, when men began to multiply on the face of the earth, and daughters were born unto them,",
+    "zh": "当人在世上多起来、又生女儿的时候，",
+    "start": 2.82,
+    "end": 8.46
+   },
+   {
+    "en": "That the sons of God saw the daughters of men that they were fair; and they took them wives of all which they chose.",
+    "zh": "神的儿子们看见人的女子美貌，就随意挑选，娶来为妻。",
+    "start": 8.46,
+    "end": 14.4
+   },
+   {
+    "en": "And the LORD said, My spirit shall not always strive with man, for that he also is flesh: yet his days shall be an hundred and twenty years.",
+    "zh": "耶和华说：人既属乎血气，我的灵就不永远住在他里面；然而他的日子还可到一百二十年。",
+    "start": 14.4,
+    "end": 22.32
+   },
+   {
+    "en": "There were giants in the earth in those days;",
+    "zh": "那时候有伟人在地上，后来神的儿子们和人的女子们交合生子；",
+    "start": 22.32,
+    "end": 24.78
+   },
+   {
+    "en": "and also after that, when the sons of God came in unto the daughters of men, and they bare children to them, the same became mighty men which were of old, men of renown.",
+    "zh": "那就是上古英武有名的人。",
+    "start": 24.78,
+    "end": 35.58
+   },
+   {
+    "en": "And God saw that the wickedness of man was great in the earth, and that every imagination of the thoughts of his heart was only evil continually.",
+    "zh": "耶和华见人在地上罪恶很大，终日所思想的尽都是恶，",
+    "start": 35.58,
+    "end": 43.98
+   },
+   {
+    "en": "And it repented the LORD that he had made man on the earth, and it grieved him at his heart.",
+    "zh": "耶和华就后悔造人在地上，心中忧伤。",
+    "start": 43.98,
+    "end": 49.74
+   },
+   {
+    "en": "And the LORD said, I will destroy man whom I have created from the face of the earth; both man, and beast, and the creeping thing, and the fowls of the air; for it repenteth me that I have made them.",
+    "zh": "耶和华说：我要将所造的人和走兽，并昆虫，以及空中的飞鸟，都从地上除灭，因为我造他们后悔了。",
+    "start": 49.74,
+    "end": 61.5
+   },
+   {
+    "en": "But Noah found grace in the eyes of the LORD.",
+    "zh": "惟有挪亚在耶和华眼前蒙恩。",
+    "start": 61.5,
+    "end": 64.62
+   },
+   {
+    "en": "These are the generations of Noah: Noah was a just man and perfect in his generations, and Noah walked with God.",
+    "zh": "挪亚的后代记在下面。挪亚是个义人，在当时的世代是个完全人。挪亚与神同行。",
+    "start": 64.62,
+    "end": 71.76
+   },
+   {
+    "en": "And Noah begat three sons, Shem, Ham, and Japheth.",
+    "zh": "挪亚生了三个儿子，就是闪、含、雅弗。",
+    "start": 71.76,
+    "end": 75.6
+   },
+   {
+    "en": "The earth also was corrupt before God, and the earth was filled with violence.",
+    "zh": "世界在神面前败坏，地上满了强暴。",
+    "start": 75.6,
+    "end": 79.68
+   },
+   {
+    "en": "And God looked upon the earth, and, behold, it was corrupt;",
+    "zh": "神观看世界，见是败坏了；",
+    "start": 79.68,
+    "end": 83.1
+   },
+   {
+    "en": "for all flesh had corrupted his way upon the earth.",
+    "zh": "凡有血气的人在地上都败坏了行为。",
+    "start": 83.1,
+    "end": 86.22
+   },
+   {
+    "en": "And God said unto Noah, The end of all flesh is come before me;",
+    "zh": "神就对挪亚说：",
+    "start": 86.22,
+    "end": 90.36
+   },
+   {
+    "en": "for the earth is filled with violence through them;",
+    "zh": "凡有血气的人，他的尽头已经来到我面前；",
+    "start": 90.36,
+    "end": 92.76
+   },
+   {
+    "en": "and, behold, I will destroy them with the earth.",
+    "zh": "因为地上满了他们的强暴，我要把他们和地一并毁灭。",
+    "start": 92.76,
+    "end": 96.06
+   },
+   {
+    "en": "Make thee an ark of gopher wood; rooms shalt thou make in the ark, and shalt pitch it within and without with pitch.",
+    "zh": "你要用歌斐木造一只方舟，分一间一间地造，里外抹上松香。",
+    "start": 96.06,
+    "end": 102.42
+   },
+   {
+    "en": "And this is the fashion which thou shalt make it of:",
+    "zh": "方舟的造法乃是这样：",
+    "start": 102.42,
+    "end": 105.12
+   },
+   {
+    "en": "The length of the ark shall be three hundred cubits, the breadth of it fifty cubits, and the height of it thirty cubits.",
+    "zh": "要长三百肘，宽五十肘，高三十肘。",
+    "start": 105.12,
+    "end": 112.8
+   },
+   {
+    "en": "A window shalt thou make to the ark, and in a cubit shalt thou finish it above;",
+    "zh": "方舟上边要留透光处，高一肘。",
+    "start": 112.8,
+    "end": 117.48
+   },
+   {
+    "en": "and the door of the ark shalt thou set in the side thereof;",
+    "zh": "方舟的门要开在旁边。",
+    "start": 117.48,
+    "end": 120.9
+   },
+   {
+    "en": "with lower, second, and third stories shalt thou make it.",
+    "zh": "方舟要分上、中、下三层。",
+    "start": 120.9,
+    "end": 124.5
+   },
+   {
+    "en": "And, behold, I, even I, do bring a flood of waters upon the earth, to destroy all flesh, wherein is the breath of life, from under heaven;",
+    "zh": "看哪，我要使洪水泛滥在地上，毁灭天下；",
+    "start": 124.5,
+    "end": 133.26
+   },
+   {
+    "en": "and every thing that is in the earth shall die.",
+    "zh": "凡地上有血肉、有气息的活物，无一不死。",
+    "start": 133.26,
+    "end": 136.44
+   },
+   {
+    "en": "But with thee will I establish my covenant;",
+    "zh": "我却要与你立约；",
+    "start": 136.44,
+    "end": 139.26
+   },
+   {
+    "en": "and thou shalt come into the ark, thou, and thy sons, and thy wife, and thy sons’ wives with thee.",
+    "zh": "你同你的妻，与儿子儿妇，都要进入方舟。",
+    "start": 139.26,
+    "end": 144.48
+   },
+   {
+    "en": "And of every living thing of all flesh, two of every sort shalt thou bring into the ark, to keep them alive with thee; they shall be male and female.",
+    "zh": "凡有血肉的活物，每样两个，一公一母，你要带进方舟，好在你那里保全生命。",
+    "start": 144.48,
+    "end": 152.58
+   },
+   {
+    "en": "Of fowls after their kind, and of cattle after their kind, of every creeping thing of the earth after his kind, two of every sort shall come unto thee, to keep them alive.",
+    "zh": "飞鸟各从其类，牲畜各从其类，地上的昆虫各从其类，每样两个，要到你那里，好保全生命。",
+    "start": 152.58,
+    "end": 162
+   },
+   {
+    "en": "And take thou unto thee of all food that is eaten, and thou shalt gather it to thee; and it shall be for food for thee, and for them.",
+    "zh": "你要拿各样食物积蓄起来，好作你和他们的食物。",
+    "start": 162,
+    "end": 170.04
+   },
+   {
+    "en": "Thus did Noah;",
+    "zh": "挪亚就这样行。",
+    "start": 170.04,
+    "end": 171.18
+   },
+   {
+    "en": "according to all that God commanded him, so did he.",
+    "zh": "凡神所吩咐的，他都照样行了。",
+    "start": 171.18,
+    "end": 174.1
+   }
+  ],
+  "date": "2026-12-31"
+ },
+ {
+  "id": "night-07",
+  "title": "第七夜",
+  "titleEn": "Seventh Night",
+  "ref": "创世记 · 第七章",
+  "refEn": "Genesis · Chapter 7",
+  "audio": "audio/night-07.mp3",
+  "duration": 167.04,
+  "units": [
+   {
+    "en": "Genesis, chapter seven.",
+    "zh": "创世记 第七章",
+    "start": 0.42,
+    "end": 2.22
+   },
+   {
+    "en": "And the LORD said unto Noah, Come thou and all thy house into the ark; for thee have I seen righteous before me in this generation.",
+    "zh": "耶和华对挪亚说：你和你的全家都要进入方舟；因为在这世代中，我见你在我面前是义人。",
+    "start": 2.22,
+    "end": 9.18
+   },
+   {
+    "en": "Of every clean beast thou shalt take to thee by sevens, the male and his female:",
+    "zh": "凡洁净的畜类，你要带七公七母；",
+    "start": 9.18,
+    "end": 13.2
+   },
+   {
+    "en": "and of beasts that are not clean by two, the male and his female.",
+    "zh": "不洁净的畜类，你要带一公一母；",
+    "start": 13.2,
+    "end": 16.98
+   },
+   {
+    "en": "Of fowls also of the air by sevens, the male and the female; to keep seed alive upon the face of all the earth.",
+    "zh": "空中的飞鸟也要带七公七母，可以留种，活在全地上；",
+    "start": 16.98,
+    "end": 23.1
+   },
+   {
+    "en": "For yet seven days, and I will cause it to rain upon the earth forty days and forty nights; and every living substance that I have made will I destroy from off the face of the earth.",
+    "zh": "因为再过七天，我要降雨在地上四十昼夜，把我所造的各种活物都从地上除灭。",
+    "start": 23.1,
+    "end": 34.68
+   },
+   {
+    "en": "And Noah did according unto all that the LORD commanded him.",
+    "zh": "挪亚就遵著耶和华所吩咐的行了。",
+    "start": 34.68,
+    "end": 38.94
+   },
+   {
+    "en": "And Noah was six hundred years old when the flood of waters was upon the earth.",
+    "zh": "当洪水泛滥在地上的时候，挪亚整六百岁。",
+    "start": 38.94,
+    "end": 43.56
+   },
+   {
+    "en": "And Noah went in, and his sons, and his wife, and his sons’ wives with him, into the ark, because of the waters of the flood.",
+    "zh": "挪亚就同他的妻和儿子儿妇都进入方舟，躲避洪水。",
+    "start": 43.56,
+    "end": 50.88
+   },
+   {
+    "en": "Of clean beasts, and of beasts that are not clean, and of fowls, and of every thing that creepeth upon the earth,",
+    "zh": "洁净的畜类和不洁净的畜类，飞鸟并地上一切的昆虫，",
+    "start": 50.88,
+    "end": 56.04
+   },
+   {
+    "en": "There went in two and two unto Noah into the ark, the male and the female, as God had commanded Noah.",
+    "zh": "都是一对一对的，有公有母，到挪亚那里进入方舟，正如神所吩咐挪亚的。",
+    "start": 56.04,
+    "end": 60.78
+   },
+   {
+    "en": "And it came to pass after seven days, that the waters of the flood were upon the earth.",
+    "zh": "过了那七天，洪水泛滥在地上。",
+    "start": 60.78,
+    "end": 64.68
+   },
+   {
+    "en": "In the six hundredth year of Noah’s life, in the second month, the seventeenth day of the month, the same day were all the fountains of the great deep broken up, and the windows of heaven were opened.",
+    "zh": "当挪亚六百岁，二月十七日那一天，大渊的泉源都裂开了，天上的窗户也敞开了，",
+    "start": 64.68,
+    "end": 73.92
+   },
+   {
+    "en": "And the rain was upon the earth forty days and forty nights.",
+    "zh": "四十昼夜降大雨在地上。",
+    "start": 73.92,
+    "end": 77.04
+   },
+   {
+    "en": "In the selfsame day entered Noah, and Shem, and Ham, and Japheth, the sons of Noah, and Noah’s wife, and the three wives of his sons with them, into the ark;",
+    "zh": "正当那日，挪亚和他三个儿子闪、含、雅弗，并挪亚的妻子和三个儿妇，都进入方舟。",
+    "start": 77.04,
+    "end": 85.44
+   },
+   {
+    "en": "They, and every beast after his kind, and all the cattle after their kind, and every creeping thing that creepeth upon the earth after his kind, and every fowl after his kind, every bird of every sort.",
+    "zh": "他们和百兽，各从其类，一切牲畜，各从其类，爬在地上的昆虫，各从其类，一切禽鸟，各从其类，都进入方舟。",
+    "start": 85.44,
+    "end": 97.08
+   },
+   {
+    "en": "And they went in unto Noah into the ark, two and two of all flesh, wherein is the breath of life.",
+    "zh": "凡有血肉、有气息的活物，都一对一对地到挪亚那里，进入方舟。",
+    "start": 97.08,
+    "end": 103.92
+   },
+   {
+    "en": "And they that went in, went in male and female of all flesh, as God had commanded him:",
+    "zh": "凡有血肉进入方舟的，都是有公有母，正如神所吩咐挪亚的。",
+    "start": 103.92,
+    "end": 108.96
+   },
+   {
+    "en": "and the LORD shut him in.",
+    "zh": "耶和华就把他关在方舟里头。",
+    "start": 108.96,
+    "end": 110.82
+   },
+   {
+    "en": "And the flood was forty days upon the earth; and the waters increased, and bare up the ark, and it was lift up above the earth.",
+    "zh": "洪水泛滥在地上四十天，水往上长，把方舟从地上漂起。",
+    "start": 110.82,
+    "end": 118.2
+   },
+   {
+    "en": "And the waters prevailed, and were increased greatly upon the earth; and the ark went upon the face of the waters.",
+    "zh": "水势浩大，在地上大大地往上长，方舟在水面上漂来漂去。",
+    "start": 118.2,
+    "end": 124.32
+   },
+   {
+    "en": "And the waters prevailed exceedingly upon the earth; and all the high hills, that were under the whole heaven, were covered.",
+    "zh": "水势在地上极其浩大，天下的高山都淹没了。",
+    "start": 124.32,
+    "end": 130.32
+   },
+   {
+    "en": "Fifteen cubits upward did the waters prevail; and the mountains were covered.",
+    "zh": "水势比山高过十五肘，山岭都淹没了。",
+    "start": 130.32,
+    "end": 136.14
+   },
+   {
+    "en": "And all flesh died that moved upon the earth, both of fowl, and of cattle, and of beast, and of every creeping thing that creepeth upon the earth, and every man:",
+    "zh": "凡在地上有血肉的动物，就是飞鸟、牲畜、走兽，和爬在地上的昆虫，以及所有的人，都死了。",
+    "start": 136.14,
+    "end": 145.38
+   },
+   {
+    "en": "All in whose nostrils was the breath of life, of all that was in the dry land, died.",
+    "zh": "凡在旱地上、鼻孔有气息的生灵都死了。",
+    "start": 145.38,
+    "end": 150.36
+   },
+   {
+    "en": "And every living substance was destroyed which was upon the face of the ground, both man, and cattle, and the creeping things, and the fowl of the heaven; and they were destroyed from the earth: and Noah only remained alive, and they that were with him in the ark.",
+    "zh": "凡地上各类的活物，连人带牲畜、昆虫，以及空中的飞鸟，都从地上除灭了，只留下挪亚和那些与他同在方舟里的。",
+    "start": 150.36,
+    "end": 163.62
+   },
+   {
+    "en": "And the waters prevailed upon the earth an hundred and fifty days.",
+    "zh": "水势浩大，在地上共一百五十天。",
+    "start": 163.62,
+    "end": 167.04
+   }
+  ],
+  "date": "2027-01-01"
+ },
+ {
+  "id": "night-08",
+  "title": "第八夜",
+  "titleEn": "Eighth Night",
+  "ref": "创世记 · 第八章",
+  "refEn": "Genesis · Chapter 8",
+  "audio": "audio/night-08.mp3",
+  "duration": 163.176,
+  "units": [
+   {
+    "en": "Genesis, chapter eight.",
+    "zh": "创世记 第八章",
+    "start": 0.6,
+    "end": 2.94
+   },
+   {
+    "en": "And God remembered Noah, and every living thing, and all the cattle that was with him in the ark:",
+    "zh": "神记念挪亚和挪亚方舟里的一切走兽牲畜。",
+    "start": 2.94,
+    "end": 7.62
+   },
+   {
+    "en": "and God made a wind to pass over the earth, and the waters asswaged;",
+    "zh": "神叫风吹地，水势渐落。",
+    "start": 7.62,
+    "end": 11.64
+   },
+   {
+    "en": "The fountains also of the deep and the windows of heaven were stopped, and the rain from heaven was restrained;",
+    "zh": "渊源和天上的窗户都闭塞了，天上的大雨也止住了。",
+    "start": 11.64,
+    "end": 16.56
+   },
+   {
+    "en": "And the waters returned from off the earth continually:",
+    "zh": "水从地上渐退。",
+    "start": 16.56,
+    "end": 19.2
+   },
+   {
+    "en": "and after the end of the hundred and fifty days the waters were abated.",
+    "zh": "过了一百五十天，水就渐消。",
+    "start": 19.2,
+    "end": 22.68
+   },
+   {
+    "en": "And the ark rested in the seventh month, on the seventeenth day of the month, upon the mountains of Ararat.",
+    "zh": "七月十七日，方舟停在亚拉腊山上。",
+    "start": 22.68,
+    "end": 28.08
+   },
+   {
+    "en": "And the waters decreased continually until the tenth month: in the tenth month, on the first day of the month, were the tops of the mountains seen.",
+    "zh": "水又渐消，到十月初一日，山顶都现出来了。",
+    "start": 28.08,
+    "end": 35.34
+   },
+   {
+    "en": "And it came to pass at the end of forty days, that Noah opened the window of the ark which he had made:",
+    "zh": "过了四十天，挪亚开了方舟的窗户，",
+    "start": 35.34,
+    "end": 40.56
+   },
+   {
+    "en": "And he sent forth a raven, which went forth to and fro, until the waters were dried up from off the earth.",
+    "zh": "放出一只乌鸦去；那乌鸦飞来飞去，直到地上的水都干了。",
+    "start": 40.56,
+    "end": 46.5
+   },
+   {
+    "en": "Also he sent forth a dove from him, to see if the waters were abated from off the face of the ground;",
+    "zh": "他又放出一只鸽子去，要看看水从地上退了没有。",
+    "start": 46.5,
+    "end": 51.48
+   },
+   {
+    "en": "But the dove found no rest for the sole of her foot, and she returned unto him into the ark, for the waters were on the face of the whole earth: then he put forth his hand, and took her, and pulled her in unto him into the ark.",
+    "zh": "但遍地上都是水，鸽子找不著落脚之地，就回到方舟挪亚那里，挪亚伸手把鸽子接进方舟来。",
+    "start": 51.48,
+    "end": 61.74
+   },
+   {
+    "en": "And he stayed yet other seven days; and again he sent forth the dove out of the ark;",
+    "zh": "他又等了七天，再把鸽子从方舟放出去。",
+    "start": 61.74,
+    "end": 66.12
+   },
+   {
+    "en": "And the dove came in to him in the evening; and, lo, in her mouth was an olive leaf pluckt off: so Noah knew that the waters were abated from off the earth.",
+    "zh": "到了晚上，鸽子回到他那里，嘴里叼著一个新拧下来的橄榄叶子，挪亚就知道地上的水退了。",
+    "start": 66.12,
+    "end": 74.58
+   },
+   {
+    "en": "And he stayed yet other seven days; and sent forth the dove; which returned not again unto him any more.",
+    "zh": "他又等了七天，放出鸽子去，鸽子就不再回来了。",
+    "start": 74.58,
+    "end": 80.4
+   },
+   {
+    "en": "And it came to pass in the six hundredth and first year, in the first month, the first day of the month, the waters were dried up from off the earth:",
+    "zh": "到挪亚六百零一岁，正月初一日，地上的水都干了。",
+    "start": 80.4,
+    "end": 87.18
+   },
+   {
+    "en": "and Noah removed the covering of the ark, and looked, and, behold, the face of the ground was dry.",
+    "zh": "挪亚撤去方舟的盖观看，便见地面上干了。",
+    "start": 87.18,
+    "end": 92.28
+   },
+   {
+    "en": "And in the second month, on the seven and twentieth day of the month, was the earth dried.",
+    "zh": "到了二月二十七日，地就都干了。",
+    "start": 92.28,
+    "end": 97.74
+   },
+   {
+    "en": "And God spake unto Noah, saying,",
+    "zh": "神对挪亚说：",
+    "start": 97.74,
+    "end": 100.32
+   },
+   {
+    "en": "Go forth of the ark, thou, and thy wife, and thy sons, and thy sons’ wives with thee.",
+    "zh": "你和你的妻子、儿子、儿妇都可以出方舟。",
+    "start": 100.32,
+    "end": 106.2
+   },
+   {
+    "en": "Bring forth with thee every living thing that is with thee, of all flesh, both of fowl, and of cattle, and of every creeping thing that creepeth upon the earth; that they may breed abundantly in the earth, and be fruitful, and multiply upon the earth.",
+    "zh": "在你那里凡有血肉的活物，就是飞鸟、牲畜，和一切爬在地上的昆虫，都要带出来，叫他在地上多多滋生，大大兴旺。",
+    "start": 106.2,
+    "end": 119.1
+   },
+   {
+    "en": "And Noah went forth, and his sons, and his wife, and his sons’ wives with him:",
+    "zh": "于是挪亚和他的妻子、儿子、儿妇都出来了。",
+    "start": 119.1,
+    "end": 124.2
+   },
+   {
+    "en": "Every beast, every creeping thing, and every fowl, and whatsoever creepeth upon the earth, after their kinds, went forth out of the ark.",
+    "zh": "一切走兽、昆虫、飞鸟，和地上所有的动物，各从其类，也都出了方舟。",
+    "start": 124.2,
+    "end": 132.06
+   },
+   {
+    "en": "And Noah builded an altar unto the LORD; and took of every clean beast, and of every clean fowl, and offered burnt offerings on the altar.",
+    "zh": "挪亚为耶和华筑了一座坛，拿各类洁净的牲畜、飞鸟献在坛上为燔祭。",
+    "start": 132.06,
+    "end": 140.1
+   },
+   {
+    "en": "And the LORD smelled a sweet savour; and the LORD said in his heart, I will not again curse the ground any more for man’s sake; for the imagination of man’s heart is evil from his youth; neither will I again smite any more every thing living, as I have done.",
+    "zh": "耶和华闻那馨香之气，就心里说：我不再因人的缘故咒诅地（人从小时心里怀著恶念），也不再按著我才行的灭各种的活物了。",
+    "start": 140.1,
+    "end": 155.76
+   },
+   {
+    "en": "While the earth remaineth, seedtime and harvest, and cold and heat, and summer and winter, and day and night shall not cease.",
+    "zh": "地还存留的时候，稼穑、寒暑、冬夏、昼夜就永不停息了。",
+    "start": 155.76,
+    "end": 163.18
+   }
+  ],
+  "date": "2027-01-02"
  }
 ];

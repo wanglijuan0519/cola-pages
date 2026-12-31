@@ -169,7 +169,12 @@
   <script>document.write('<script src="episodes.js?t='+Date.now()+'"><\/script>');</script>
   <script>
   (function(){
-    const eps = window.EPISODES || [];
+    // 囤好的夜按 date 解封：不到那天不露出来（手机本地日期比）
+    const allEps = window.EPISODES || [];
+    const _now = new Date();
+    const todayStr = _now.getFullYear() + '-' + String(_now.getMonth()+1).padStart(2,'0') + '-' + String(_now.getDate()).padStart(2,'0');
+    const eps = allEps.filter(e => !e.date || e.date <= todayStr);
+    if (!eps.length && allEps.length) eps.push(allEps[allEps.length-1]);
     const audio = document.getElementById('audio');
     const disc = document.getElementById('disc');
     const textEl = document.getElementById('text');
