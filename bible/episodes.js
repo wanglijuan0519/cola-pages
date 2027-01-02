@@ -1697,5 +1697,227 @@ window.EPISODES = [
    }
   ],
   "date": "2027-01-02"
+ },
+ {
+  "id": "night-09",
+  "title": "第九夜",
+  "titleEn": "Ninth Night",
+  "ref": "创世记 · 第九章",
+  "refEn": "Genesis · Chapter 9",
+  "audio": "audio/night-09.mp3",
+  "duration": 190.512,
+  "units": [
+   {
+    "en": "Genesis, chapter nine.",
+    "zh": "创世记 第九章",
+    "start": 0.6,
+    "end": 2.46
+   },
+   {
+    "en": "And God blessed Noah and his sons, and said unto them, Be fruitful, and multiply, and replenish the earth.",
+    "zh": "神赐福给挪亚和他的儿子，对他们说：你们要生养众多，遍满了地。",
+    "start": 2.46,
+    "end": 8.28
+   },
+   {
+    "en": "And the fear of you and the dread of you shall be upon every beast of the earth, and upon every fowl of the air, upon all that moveth upon the earth, and upon all the fishes of the sea; into your hand are they delivered.",
+    "zh": "凡地上的走兽和空中的飞鸟都必惊恐，惧怕你们，连地上一切的昆虫并海里一切的鱼都交付你们的手。",
+    "start": 8.28,
+    "end": 21.36
+   },
+   {
+    "en": "Every moving thing that liveth shall be meat for you;",
+    "zh": "凡活著的动物都可以作你们的食物。",
+    "start": 21.36,
+    "end": 24.6
+   },
+   {
+    "en": "even as the green herb have I given you all things.",
+    "zh": "这一切我都赐给你们，如同菜蔬一样。",
+    "start": 24.6,
+    "end": 27.9
+   },
+   {
+    "en": "But flesh with the life thereof, which is the blood thereof, shall ye not eat.",
+    "zh": "惟独肉带著血，那就是他的生命，你们不可吃。",
+    "start": 27.9,
+    "end": 32.58
+   },
+   {
+    "en": "And surely your blood of your lives will I require; at the hand of every beast will I require it, and at the hand of man; at the hand of every man’s brother will I require the life of man.",
+    "zh": "流你们血、害你们命的，无论是兽是人，我必讨他的罪，就是向各人的弟兄也是如此。",
+    "start": 32.58,
+    "end": 43.2
+   },
+   {
+    "en": "Whoso sheddeth man’s blood, by man shall his blood be shed: for in the image of God made he man.",
+    "zh": "凡流人血的，他的血也必被人所流，因为神造人是照自己的形像造的。",
+    "start": 43.2,
+    "end": 49.56
+   },
+   {
+    "en": "And you, be ye fruitful, and multiply; bring forth abundantly in the earth, and multiply therein.",
+    "zh": "你们要生养众多，在地上昌盛繁茂。",
+    "start": 49.56,
+    "end": 55.5
+   },
+   {
+    "en": "And God spake unto Noah, and to his sons with him, saying,",
+    "zh": "神晓谕挪亚和他的儿子说：",
+    "start": 55.5,
+    "end": 58.56
+   },
+   {
+    "en": "And I, behold, I establish my covenant with you, and with your seed after you;",
+    "zh": "我与你们和你们的后裔立约，",
+    "start": 58.56,
+    "end": 63.12
+   },
+   {
+    "en": "And with every living creature that is with you, of the fowl, of the cattle, and of every beast of the earth with you; from all that go out of the ark, to every beast of the earth.",
+    "zh": "并与你们这里的一切活物─就是飞鸟、牲畜、走兽，凡从方舟里出来的活物─立约。",
+    "start": 63.12,
+    "end": 71.64
+   },
+   {
+    "en": "And I will establish my covenant with you; neither shall all flesh be cut off any more by the waters of a flood; neither shall there any more be a flood to destroy the earth.",
+    "zh": "我与你们立约，凡有血肉的，不再被洪水灭绝，也不再有洪水毁坏地了。",
+    "start": 71.64,
+    "end": 80.22
+   },
+   {
+    "en": "And God said, This is the token of the covenant which I make between me and you and every living creature that is with you, for perpetual generations:",
+    "zh": "神说：我与你们并你们这里的各样活物所立的永约是有记号的。",
+    "start": 80.22,
+    "end": 87.3
+   },
+   {
+    "en": "I do set my bow in the cloud, and it shall be for a token of a covenant between me and the earth.",
+    "zh": "我把虹放在云彩中，这就可作我与地立约的记号了。",
+    "start": 87.3,
+    "end": 91.98
+   },
+   {
+    "en": "And it shall come to pass, when I bring a cloud over the earth, that the bow shall be seen in the cloud:",
+    "zh": "我使云彩盖地的时候，必有虹现在云彩中，",
+    "start": 91.98,
+    "end": 96.9
+   },
+   {
+    "en": "And I will remember my covenant, which is between me and you and every living creature of all flesh; and the waters shall no more become a flood to destroy all flesh.",
+    "zh": "我便记念我与你们和各样有血肉的活物所立的约，水就再不泛滥、毁坏一切有血肉的物了。",
+    "start": 96.9,
+    "end": 106.8
+   },
+   {
+    "en": "And the bow shall be in the cloud; and I will look upon it, that I may remember the everlasting covenant between God and every living creature of all flesh that is upon the earth.",
+    "zh": "虹必现在云彩中，我看见，就要记念我与地上各样有血肉的活物所立的永约。",
+    "start": 106.8,
+    "end": 117.12
+   },
+   {
+    "en": "And God said unto Noah, This is the token of the covenant, which I have established between me and all flesh that is upon the earth.",
+    "zh": "神对挪亚说：这就是我与地上一切有血肉之物立约的记号了。",
+    "start": 117.12,
+    "end": 124.02
+   },
+   {
+    "en": "And the sons of Noah, that went forth of the ark, were Shem, and Ham, and Japheth:",
+    "zh": "出方舟挪亚的儿子就是闪、含、雅弗。",
+    "start": 124.02,
+    "end": 129.12
+   },
+   {
+    "en": "and Ham is the father of Canaan.",
+    "zh": "含是迦南的父亲。",
+    "start": 129.12,
+    "end": 131.46
+   },
+   {
+    "en": "These are the three sons of Noah: and of them was the whole earth overspread.",
+    "zh": "这是挪亚的三个儿子，他们的后裔分散在全地。",
+    "start": 131.46,
+    "end": 135.6
+   },
+   {
+    "en": "And Noah began to be an husbandman, and he planted a vineyard:",
+    "zh": "挪亚作起农夫来，栽了一个葡萄园。",
+    "start": 135.6,
+    "end": 139.26
+   },
+   {
+    "en": "And he drank of the wine, and was drunken; and he was uncovered within his tent.",
+    "zh": "他喝了园中的酒便醉了，在帐棚里赤著身子。",
+    "start": 139.26,
+    "end": 143.82
+   },
+   {
+    "en": "And Ham, the father of Canaan, saw the nakedness of his father, and told his two brethren without.",
+    "zh": "迦南的父亲含看见他父亲赤身，就到外边告诉他两个弟兄。",
+    "start": 143.82,
+    "end": 149.28
+   },
+   {
+    "en": "And Shem and Japheth took a garment, and laid it upon both their shoulders, and went backward, and covered the nakedness of their father;",
+    "zh": "于是闪和雅弗拿件衣服搭在肩上，倒退著进去，给他父亲盖上；",
+    "start": 149.28,
+    "end": 156.3
+   },
+   {
+    "en": "and their faces were backward, and they saw not their father’s nakedness.",
+    "zh": "他们背著脸就看不见父亲的赤身。",
+    "start": 156.3,
+    "end": 160.56
+   },
+   {
+    "en": "And Noah awoke from his wine, and knew what his younger son had done unto him.",
+    "zh": "挪亚醒了酒，知道小儿子向他所做的事，",
+    "start": 160.56,
+    "end": 165.12
+   },
+   {
+    "en": "And he said, Cursed be Canaan;",
+    "zh": "就说：",
+    "start": 165.12,
+    "end": 167.16
+   },
+   {
+    "en": "a servant of servants shall he be unto his brethren.",
+    "zh": "迦南当受咒诅，必给他弟兄作奴仆的奴仆；",
+    "start": 167.16,
+    "end": 170.46
+   },
+   {
+    "en": "And he said, Blessed be the LORD God of Shem; and Canaan shall be his servant.",
+    "zh": "又说：耶和华─闪的神是应当称颂的！愿迦南作闪的奴仆。",
+    "start": 170.46,
+    "end": 176.34
+   },
+   {
+    "en": "God shall enlarge Japheth, and he shall dwell in the tents of Shem;",
+    "zh": "愿神使雅弗扩张，使他住在闪的帐棚里；",
+    "start": 176.34,
+    "end": 179.94
+   },
+   {
+    "en": "and Canaan shall be his servant.",
+    "zh": "又愿迦南作他的奴仆。",
+    "start": 179.94,
+    "end": 181.98
+   },
+   {
+    "en": "And Noah lived after the flood three hundred and fifty years.",
+    "zh": "洪水以后，挪亚又活了三百五十年。",
+    "start": 181.98,
+    "end": 185.58
+   },
+   {
+    "en": "And all the days of Noah were nine hundred and fifty years: and he died.",
+    "zh": "挪亚共活了九百五十岁就死了。",
+    "start": 185.58,
+    "end": 190.51
+   }
+  ],
+  "date": "2027-01-02"
  }
 ];
