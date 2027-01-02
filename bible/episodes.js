@@ -1919,5 +1919,1151 @@ window.EPISODES = [
    }
   ],
   "date": "2027-01-02"
+ },
+ {
+  "id": "night-10",
+  "title": "第十夜",
+  "titleEn": "Tenth Night",
+  "ref": "创世记 · 第十章",
+  "refEn": "Genesis · Chapter 10",
+  "audio": "audio/night-10.mp3",
+  "duration": 167.88,
+  "units": [
+   {
+    "en": "Genesis, chapter ten.",
+    "zh": "创世记 第十章",
+    "start": 0.3,
+    "end": 2.4
+   },
+   {
+    "en": "Now these are the generations of the sons of Noah, Shem, Ham, and Japheth:",
+    "zh": "挪亚的儿子闪、含、雅弗的后代记在下面。",
+    "start": 2.4,
+    "end": 6.6
+   },
+   {
+    "en": "and unto them were sons born after the flood.",
+    "zh": "洪水以后，他们都生了儿子。",
+    "start": 6.6,
+    "end": 9.72
+   },
+   {
+    "en": "The sons of Japheth; Gomer, and Magog, and Madai, and Javan, and Tubal, and Meshech, and Tiras.",
+    "zh": "雅弗的儿子是歌篾、玛各、玛代、雅完、土巴、米设、提拉。",
+    "start": 9.72,
+    "end": 16.14
+   },
+   {
+    "en": "And the sons of Gomer; Ashkenaz, and Riphath, and Togarmah.",
+    "zh": "歌篾的儿子是亚实基拿、利法、陀迦玛。",
+    "start": 16.14,
+    "end": 19.14
+   },
+   {
+    "en": "And the sons of Javan; Elishah, and Tarshish, Kittim, and Dodanim.",
+    "zh": "雅完的儿子是以利沙、他施、基提、多单。",
+    "start": 19.14,
+    "end": 23.1
+   },
+   {
+    "en": "By these were the isles of the Gentiles divided in their lands; every one after his tongue, after their families, in their nations.",
+    "zh": "这些人的后裔将各国的地土、海岛分开居住，各随各的方言、宗族立国。",
+    "start": 23.1,
+    "end": 30.24
+   },
+   {
+    "en": "And the sons of Ham; Cush, and Mizraim, and Phut, and Canaan.",
+    "zh": "含的儿子是古实、麦西、弗、迦南。",
+    "start": 30.24,
+    "end": 34.74
+   },
+   {
+    "en": "And the sons of Cush; Seba, and Havilah, and Sabtah, and Raamah, and Sabtechah: and the sons of Raamah; Sheba, and Dedan.",
+    "zh": "古实的儿子是西巴、哈腓拉、撒弗他、拉玛、撒弗提迦。拉玛的儿子是示巴、底但。",
+    "start": 34.74,
+    "end": 42.48
+   },
+   {
+    "en": "And Cush begat Nimrod: he began to be a mighty one in the earth.",
+    "zh": "古实又生宁录，他为世上英雄之首。",
+    "start": 42.48,
+    "end": 46.8
+   },
+   {
+    "en": "He was a mighty hunter before the LORD:",
+    "zh": "他在耶和华面前是个英勇的猎户，所以俗语说：",
+    "start": 46.8,
+    "end": 48.96
+   },
+   {
+    "en": "wherefore it is said, Even as Nimrod the mighty hunter before the LORD.",
+    "zh": "像宁录在耶和华面前是个英勇的猎户。",
+    "start": 48.96,
+    "end": 52.32
+   },
+   {
+    "en": "And the beginning of his kingdom was Babel, and Erech, and Accad, and Calneh, in the land of Shinar.",
+    "zh": "他国的起头是巴别、以力、亚甲、甲尼，都在示拿地。",
+    "start": 52.32,
+    "end": 58.08
+   },
+   {
+    "en": "Out of that land went forth Asshur, and builded Nineveh, and the city Rehoboth, and Calah,",
+    "zh": "他从那地出来往亚述去，建造尼尼微、利河伯、迦拉，",
+    "start": 58.08,
+    "end": 63.36
+   },
+   {
+    "en": "And Resen between Nineveh and Calah: the same is a great city.",
+    "zh": "和尼尼微、迦拉中间的利鲜，这就是那大城。",
+    "start": 63.36,
+    "end": 66.96
+   },
+   {
+    "en": "And Mizraim begat Ludim, and Anamim, and Lehabim, and Naphtuhim,",
+    "zh": "麦西生路低人、亚拿米人、利哈比人、拿弗土希人、",
+    "start": 66.96,
+    "end": 71.52
+   },
+   {
+    "en": "And Pathrusim, and Casluhim, (out of whom came Philistim,) and Caphtorim.",
+    "zh": "帕斯鲁细人、迦斯路希人、迦斐托人；从迦斐托出来的有非利士人。",
+    "start": 71.52,
+    "end": 75.96
+   },
+   {
+    "en": "And Canaan begat Sidon his first born, and Heth,",
+    "zh": "迦南生长子西顿，又生赫",
+    "start": 75.96,
+    "end": 79.26
+   },
+   {
+    "en": "And the Jebusite, and the Amorite, and the Girgasite,",
+    "zh": "和耶布斯人、亚摩利人、革迦撒人、",
+    "start": 79.26,
+    "end": 82.5
+   },
+   {
+    "en": "And the Hivite, and the Arkite, and the Sinite,",
+    "zh": "希未人、亚基人、西尼人、",
+    "start": 82.5,
+    "end": 84.54
+   },
+   {
+    "en": "And the Arvadite, and the Zemarite, and the Hamathite: and afterward were the families of the Canaanites spread abroad.",
+    "zh": "亚瓦底人、洗玛利人、哈马人，后来迦南的诸族分散了。",
+    "start": 84.54,
+    "end": 91.02
+   },
+   {
+    "en": "And the border of the Canaanites was from Sidon, as thou comest to Gerar, unto Gaza; as thou goest, unto Sodom, and Gomorrah, and Admah, and Zeboim, even unto Lasha.",
+    "zh": "迦南的境界是从西顿向基拉耳的路上，直到迦萨，又向所多玛、蛾摩拉、押玛、洗扁的路上，直到拉沙。",
+    "start": 91.02,
+    "end": 100.44
+   },
+   {
+    "en": "These are the sons of Ham, after their families, after their tongues, in their countries, and in their nations.",
+    "zh": "这就是含的后裔，各随他们的宗族、方言，所住的地土、邦国。",
+    "start": 100.44,
+    "end": 106.2
+   },
+   {
+    "en": "Unto Shem also, the father of all the children of Eber, the brother of Japheth the elder, even to him were children born.",
+    "zh": "雅弗的哥哥闪，是希伯子孙之祖，他也生了儿子。",
+    "start": 106.2,
+    "end": 114.12
+   },
+   {
+    "en": "The children of Shem; Elam, and Asshur, and Arphaxad, and Lud, and Aram.",
+    "zh": "闪的儿子是以拦、亚述、亚法撒、路德、亚兰。",
+    "start": 114.12,
+    "end": 119.1
+   },
+   {
+    "en": "And the children of Aram; Uz, and Hul, and Gether, and Mash.",
+    "zh": "亚兰的儿子是乌斯、户勒、基帖、玛施。",
+    "start": 119.1,
+    "end": 123.36
+   },
+   {
+    "en": "And Arphaxad begat Salah;",
+    "zh": "亚法撒生沙拉；",
+    "start": 123.36,
+    "end": 125.34
+   },
+   {
+    "en": "and Salah begat Eber.",
+    "zh": "沙拉生希伯。",
+    "start": 125.34,
+    "end": 127.2
+   },
+   {
+    "en": "And unto Eber were born two sons: the name of one was Peleg; for in his days was the earth divided; and his brother’s name was Joktan.",
+    "zh": "希伯生了两个儿子，一个名叫法勒【法勒就是分的意思】，因为那时人就分地居住；法勒的兄弟名叫约坍。",
+    "start": 127.2,
+    "end": 135.18
+   },
+   {
+    "en": "And Joktan begat Almodad, and Sheleph, and Hazarmaveth, and Jerah,",
+    "zh": "约坍生亚摩答、沙列、哈萨玛非、耶拉、",
+    "start": 135.18,
+    "end": 139.26
+   },
+   {
+    "en": "And Hadoram, and Uzal, and Diklah,",
+    "zh": "哈多兰、乌萨、德拉、",
+    "start": 139.26,
+    "end": 141.96
+   },
+   {
+    "en": "And Obal, and Abimael, and Sheba,",
+    "zh": "俄巴路、亚比玛利、示巴、",
+    "start": 141.96,
+    "end": 144.6
+   },
+   {
+    "en": "And Ophir, and Havilah, and Jobab: all these were the sons of Joktan.",
+    "zh": "阿斐、哈腓拉、约巴，这都是约坍的儿子。",
+    "start": 144.6,
+    "end": 148.92
+   },
+   {
+    "en": "And their dwelling was from Mesha, as thou goest unto Sephar a mount of the east.",
+    "zh": "他们所住的地方是从米沙直到西发东边的山。",
+    "start": 148.92,
+    "end": 153.96
+   },
+   {
+    "en": "These are the sons of Shem, after their families, after their tongues, in their lands, after their nations.",
+    "zh": "这就是闪的子孙，各随他们的宗族、方言，所住的地土、邦国。",
+    "start": 153.96,
+    "end": 159.9
+   },
+   {
+    "en": "These are the families of the sons of Noah, after their generations, in their nations:",
+    "zh": "这些都是挪亚三个儿子的宗族，各随他们的支派立国。",
+    "start": 159.9,
+    "end": 164.34
+   },
+   {
+    "en": "and by these were the nations divided in the earth after the flood.",
+    "zh": "洪水以后，他们在地上分为邦国。",
+    "start": 164.34,
+    "end": 167.88
+   }
+  ],
+  "date": "2027-01-03"
+ },
+ {
+  "id": "night-11",
+  "title": "第十一夜",
+  "titleEn": "Eleventh Night",
+  "ref": "创世记 · 第十一章",
+  "refEn": "Genesis · Chapter 11",
+  "audio": "audio/night-11.mp3",
+  "duration": 193.128,
+  "units": [
+   {
+    "en": "Genesis, chapter eleven.",
+    "zh": "创世记 第十一章",
+    "start": 0.54,
+    "end": 2.58
+   },
+   {
+    "en": "And the whole earth was of one language, and of one speech.",
+    "zh": "那时，天下人的口音、言语都是一样。",
+    "start": 2.58,
+    "end": 6.12
+   },
+   {
+    "en": "And it came to pass, as they journeyed from the east, that they found a plain in the land of Shinar; and they dwelt there.",
+    "zh": "他们往东边迁移的时候，在示拿地遇见一片平原，就住在那里。",
+    "start": 6.12,
+    "end": 12.96
+   },
+   {
+    "en": "And they said one to another, Go to, let us make brick, and burn them thoroughly. And they had brick for stone, and slime had they for morter.",
+    "zh": "他们彼此商量说：来吧！我们要做砖，把砖烧透了。他们就拿砖当石头，又拿石漆当灰泥。",
+    "start": 12.96,
+    "end": 20.46
+   },
+   {
+    "en": "And they said, Go to, let us build us a city and a tower, whose top may reach unto heaven; and let us make us a name, lest we be scattered abroad upon the face of the whole earth.",
+    "zh": "他们说：来吧！我们要建造一座城和一座塔，塔顶通天，为要传扬我们的名，免得我们分散在全地上。",
+    "start": 20.46,
+    "end": 30.66
+   },
+   {
+    "en": "And the LORD came down to see the city and the tower, which the children of men builded.",
+    "zh": "耶和华降临，要看看世人所建造的城和塔。",
+    "start": 30.66,
+    "end": 34.98
+   },
+   {
+    "en": "And the LORD said, Behold, the people is one, and they have all one language; and this they begin to do: and now nothing will be restrained from them, which they have imagined to do.",
+    "zh": "耶和华说：看哪，他们成为一样的人民，都是一样的言语，如今既做起这事来，以后他们所要做的事就没有不成就的了。",
+    "start": 34.98,
+    "end": 45.72
+   },
+   {
+    "en": "Go to, let us go down, and there confound their language, that they may not understand one another’s speech.",
+    "zh": "我们下去，在那里变乱他们的口音，使他们的言语彼此不通。",
+    "start": 45.72,
+    "end": 52.44
+   },
+   {
+    "en": "So the LORD scattered them abroad from thence upon the face of all the earth:",
+    "zh": "于是耶和华使他们从那里分散在全地上；",
+    "start": 52.44,
+    "end": 56.28
+   },
+   {
+    "en": "and they left off to build the city.",
+    "zh": "他们就停工，不造那城了。",
+    "start": 56.28,
+    "end": 58.74
+   },
+   {
+    "en": "Therefore is the name of it called Babel; because the LORD did there confound the language of all the earth: and from thence did the LORD scatter them abroad upon the face of all the earth.",
+    "zh": "因为耶和华在那里变乱天下人的言语，使众人分散在全地上，所以那城名叫巴别【就是变乱的意思】。",
+    "start": 58.74,
+    "end": 67.86
+   },
+   {
+    "en": "These are the generations of Shem:",
+    "zh": "闪的后代记在下面。",
+    "start": 67.86,
+    "end": 69.84
+   },
+   {
+    "en": "Shem was an hundred years old, and begat Arphaxad two years after the flood:",
+    "zh": "洪水以后二年，闪一百岁生了亚法撒。",
+    "start": 69.84,
+    "end": 74.34
+   },
+   {
+    "en": "And Shem lived after he begat Arphaxad five hundred years, and begat sons and daughters.",
+    "zh": "闪生亚法撒之后又活了五百年，并且生儿养女。",
+    "start": 74.34,
+    "end": 79.92
+   },
+   {
+    "en": "And Arphaxad lived five and thirty years, and begat Salah:",
+    "zh": "亚法撒活到三十五岁，生了沙拉。",
+    "start": 79.92,
+    "end": 84.24
+   },
+   {
+    "en": "And Arphaxad lived after he begat Salah four hundred and three years, and begat sons and daughters.",
+    "zh": "亚法撒生沙拉之后又活了四百零三年，并且生儿养女。",
+    "start": 84.24,
+    "end": 90.24
+   },
+   {
+    "en": "And Salah lived thirty years, and begat Eber:",
+    "zh": "沙拉活到三十岁，生了希伯。",
+    "start": 90.24,
+    "end": 93.48
+   },
+   {
+    "en": "And Salah lived after he begat Eber four hundred and three years, and begat sons and daughters.",
+    "zh": "沙拉生希伯之后又活了四百零三年，并且生儿养女。",
+    "start": 93.48,
+    "end": 99.54
+   },
+   {
+    "en": "And Eber lived four and thirty years, and begat Peleg:",
+    "zh": "希伯活到三十四岁，生了法勒。",
+    "start": 99.54,
+    "end": 103.68
+   },
+   {
+    "en": "And Eber lived after he begat Peleg four hundred and thirty years, and begat sons and daughters.",
+    "zh": "希伯生法勒之后又活了四百三十年，并且生儿养女。",
+    "start": 103.68,
+    "end": 108.96
+   },
+   {
+    "en": "And Peleg lived thirty years, and begat Reu:",
+    "zh": "法勒活到三十岁，生了拉吴。",
+    "start": 108.96,
+    "end": 112.02
+   },
+   {
+    "en": "And Peleg lived after he begat Reu two hundred and nine years, and begat sons and daughters.",
+    "zh": "法勒生拉吴之后又活了二百零九年，并且生儿养女。",
+    "start": 112.02,
+    "end": 117.24
+   },
+   {
+    "en": "And Reu lived two and thirty years, and begat Serug:",
+    "zh": "拉吴活到三十二岁，生了西鹿。",
+    "start": 117.24,
+    "end": 120.54
+   },
+   {
+    "en": "And Reu lived after he begat Serug two hundred and seven years, and begat sons and daughters.",
+    "zh": "拉吴生西鹿之后又活了二百零七年，并且生儿养女。",
+    "start": 120.54,
+    "end": 125.76
+   },
+   {
+    "en": "And Serug lived thirty years, and begat Nahor:",
+    "zh": "西鹿活到三十岁，生了拿鹤。",
+    "start": 125.76,
+    "end": 129.06
+   },
+   {
+    "en": "And Serug lived after he begat Nahor two hundred years, and begat sons and daughters.",
+    "zh": "西鹿生拿鹤之后又活了二百年，并且生儿养女。",
+    "start": 129.06,
+    "end": 134.88
+   },
+   {
+    "en": "And Nahor lived nine and twenty years, and begat Terah:",
+    "zh": "拿鹤活到二十九岁，生了他拉。",
+    "start": 134.88,
+    "end": 139.02
+   },
+   {
+    "en": "And Nahor lived after he begat Terah an hundred and nineteen years, and begat sons and daughters.",
+    "zh": "拿鹤生他拉之后又活了一百一十九年，并且生儿养女。",
+    "start": 139.02,
+    "end": 144.54
+   },
+   {
+    "en": "And Terah lived seventy years, and begat Abram, Nahor, and Haran.",
+    "zh": "他拉活到七十岁，生了亚伯兰、拿鹤、哈兰。",
+    "start": 144.54,
+    "end": 149.16
+   },
+   {
+    "en": "Now these are the generations of Terah:",
+    "zh": "他拉的后代记在下面。",
+    "start": 149.16,
+    "end": 151.2
+   },
+   {
+    "en": "Terah begat Abram, Nahor, and Haran;",
+    "zh": "他拉生亚伯兰、拿鹤、哈兰；",
+    "start": 151.2,
+    "end": 153.72
+   },
+   {
+    "en": "and Haran begat Lot.",
+    "zh": "哈兰生罗得。",
+    "start": 153.72,
+    "end": 155.64
+   },
+   {
+    "en": "And Haran died before his father Terah in the land of his nativity, in Ur of the Chaldees.",
+    "zh": "哈兰死在他的本地迦勒底的吾珥，在他父亲他拉之先。",
+    "start": 155.64,
+    "end": 161.28
+   },
+   {
+    "en": "And Abram and Nahor took them wives: the name of Abram’s wife was Sarai; and the name of Nahor’s wife, Milcah, the daughter of Haran, the father of Milcah, and the father of Iscah.",
+    "zh": "亚伯兰、拿鹤各娶了妻：亚伯兰的妻子名叫撒莱；拿鹤的妻子名叫密迦，是哈兰的女儿；哈兰是密迦和亦迦的父亲。",
+    "start": 161.28,
+    "end": 171.72
+   },
+   {
+    "en": "But Sarai was barren; she had no child.",
+    "zh": "撒莱不生育，没有孩子。",
+    "start": 171.72,
+    "end": 174.84
+   },
+   {
+    "en": "And Terah took Abram his son, and Lot the son of Haran his son’s son, and Sarai his daughter in law, his son Abram’s wife; and they went forth with them from Ur of the Chaldees, to go into the land of Canaan; and they came unto Haran, and dwelt there.",
+    "zh": "他拉带著他儿子亚伯兰和他孙子哈兰的儿子罗得，并他儿妇亚伯兰的妻子撒莱，出了迦勒底的吾珥，要往迦南地去；他们走到哈兰，就住在那里。",
+    "start": 174.84,
+    "end": 188.64
+   },
+   {
+    "en": "And the days of Terah were two hundred and five years: and Terah died in Haran.",
+    "zh": "他拉共活了二百零五岁，就死在哈兰。",
+    "start": 188.64,
+    "end": 193.13
+   }
+  ],
+  "date": "2027-01-04"
+ },
+ {
+  "id": "night-12",
+  "title": "第十二夜",
+  "titleEn": "Twelfth Night",
+  "ref": "创世记 · 第十二章",
+  "refEn": "Genesis · Chapter 12",
+  "audio": "audio/night-12.mp3",
+  "duration": 162.216,
+  "units": [
+   {
+    "en": "Genesis, chapter twelve.",
+    "zh": "创世记 第十二章",
+    "start": 0.42,
+    "end": 2.82
+   },
+   {
+    "en": "Now the LORD had said unto Abram, Get thee out of thy country, and from thy kindred, and from thy father’s house, unto a land that I will shew thee:",
+    "zh": "耶和华对亚伯兰说：你要离开本地、本族、父家，往我所要指示你的地去。",
+    "start": 2.82,
+    "end": 10.5
+   },
+   {
+    "en": "And I will make of thee a great nation, and I will bless thee, and make thy name great; and thou shalt be a blessing:",
+    "zh": "我必叫你成为大国。我必赐福给你，叫你的名为大；你也要叫别人得福。",
+    "start": 10.5,
+    "end": 16.38
+   },
+   {
+    "en": "And I will bless them that bless thee, and curse him that curseth thee: and in thee shall all families of the earth be blessed.",
+    "zh": "为你祝福的，我必赐福与他；那咒诅你的，我必咒诅他。地上的万族都要因你得福。",
+    "start": 16.38,
+    "end": 23.28
+   },
+   {
+    "en": "So Abram departed, as the LORD had spoken unto him;",
+    "zh": "亚伯兰就照著耶和华的吩咐去了；",
+    "start": 23.28,
+    "end": 26.46
+   },
+   {
+    "en": "and Lot went with him:",
+    "zh": "罗得也和他同去。",
+    "start": 26.46,
+    "end": 27.78
+   },
+   {
+    "en": "and Abram was seventy and five years old when he departed out of Haran.",
+    "zh": "亚伯兰出哈兰的时候年七十五岁。",
+    "start": 27.78,
+    "end": 31.68
+   },
+   {
+    "en": "And Abram took Sarai his wife, and Lot his brother’s son, and all their substance that they had gathered, and the souls that they had gotten in Haran; and they went forth to go into the land of Canaan; and into the land of Canaan they came.",
+    "zh": "亚伯兰将他妻子撒莱和姪儿罗得，连他们在哈兰所积蓄的财物、所得的人口，都带往迦南地去。他们就到了迦南地。",
+    "start": 31.68,
+    "end": 45.66
+   },
+   {
+    "en": "And Abram passed through the land unto the place of Sichem, unto the plain of Moreh.",
+    "zh": "亚伯兰经过那地，到了示剑地方、摩利橡树那里。",
+    "start": 45.66,
+    "end": 50.16
+   },
+   {
+    "en": "And the Canaanite was then in the land.",
+    "zh": "那时迦南人住在那地。",
+    "start": 50.16,
+    "end": 52.8
+   },
+   {
+    "en": "And the LORD appeared unto Abram, and said, Unto thy seed will I give this land: and there builded he an altar unto the LORD, who appeared unto him.",
+    "zh": "耶和华向亚伯兰显现，说：我要把这地赐给你的后裔。亚伯兰就在那里为向他显现的耶和华筑了一座坛。",
+    "start": 52.8,
+    "end": 62.64
+   },
+   {
+    "en": "And he removed from thence unto a mountain on the east of Bethel, and pitched his tent, having Bethel on the west, and Hai on the east: and there he builded an altar unto the LORD, and called upon the name of the LORD.",
+    "zh": "从那里他又迁到伯特利东边的山，支搭帐棚；西边是伯特利，东边是艾。他在那里又为耶和华筑了一座坛，求告耶和华的名。",
+    "start": 62.64,
+    "end": 74.94
+   },
+   {
+    "en": "And Abram journeyed, going on still toward the south.",
+    "zh": "后来亚伯兰又渐渐迁往南地去。",
+    "start": 74.94,
+    "end": 78.42
+   },
+   {
+    "en": "And there was a famine in the land: and Abram went down into Egypt to sojourn there; for the famine was grievous in the land.",
+    "zh": "那地遭遇饥荒。因饥荒甚大，亚伯兰就下埃及去，要在那里暂居。",
+    "start": 78.42,
+    "end": 85.02
+   },
+   {
+    "en": "And it came to pass, when he was come near to enter into Egypt, that he said unto Sarai his wife, Behold now, I know that thou art a fair woman to look upon:",
+    "zh": "将近埃及，就对他妻子撒莱说：我知道你是容貌俊美的妇人。",
+    "start": 85.02,
+    "end": 94.68
+   },
+   {
+    "en": "Therefore it shall come to pass, when the Egyptians shall see thee, that they shall say, This is his wife:",
+    "zh": "埃及人看见你必说：",
+    "start": 94.68,
+    "end": 100.38
+   },
+   {
+    "en": "and they will kill me, but they will save thee alive.",
+    "zh": "这是他的妻子，他们就要杀我，却叫你存活。",
+    "start": 100.38,
+    "end": 103.38
+   },
+   {
+    "en": "Say, I pray thee, thou art my sister: that it may be well with me for thy sake; and my soul shall live because of thee.",
+    "zh": "求你说，你是我的妹子，使我因你得平安，我的命也因你存活。",
+    "start": 103.38,
+    "end": 111.24
+   },
+   {
+    "en": "And it came to pass, that, when Abram was come into Egypt, the Egyptians beheld the woman that she was very fair.",
+    "zh": "及至亚伯兰到了埃及，埃及人看见那妇人极其美貌。",
+    "start": 111.24,
+    "end": 119.1
+   },
+   {
+    "en": "The princes also of Pharaoh saw her, and commended her before Pharaoh:",
+    "zh": "法老的臣宰看见了他，就在法老面前夸奖他。",
+    "start": 119.1,
+    "end": 122.58
+   },
+   {
+    "en": "and the woman was taken into Pharaoh’s house.",
+    "zh": "那妇人就被带进法老的宫去。",
+    "start": 122.58,
+    "end": 125.46
+   },
+   {
+    "en": "And he entreated Abram well for her sake: and he had sheep, and oxen, and he asses, and menservants, and maidservants, and she asses, and camels.",
+    "zh": "法老因这妇人就厚待亚伯兰，亚伯兰得了许多牛、羊、骆驼、公驴、母驴、仆婢。",
+    "start": 125.46,
+    "end": 134.34
+   },
+   {
+    "en": "And the LORD plagued Pharaoh and his house with great plagues because of Sarai Abram’s wife.",
+    "zh": "耶和华因亚伯兰妻子撒莱的缘故，降大灾与法老和他的全家。",
+    "start": 134.34,
+    "end": 138.84
+   },
+   {
+    "en": "And Pharaoh called Abram, and said, What is this that thou hast done unto me? why didst thou not tell me that she was thy wife?",
+    "zh": "法老就召了亚伯兰来，说：你这向我做的是什么事呢？为什么没有告诉我他是你的妻子？",
+    "start": 138.84,
+    "end": 146.94
+   },
+   {
+    "en": "Why saidst thou, She is my sister? so I might have taken her to me to wife: now therefore behold thy wife, take her, and go thy way.",
+    "zh": "为什么说他是你的妹子，以致我把他取来要作我的妻子？现在你的妻子在这里，可以带他走吧。",
+    "start": 146.94,
+    "end": 155.82
+   },
+   {
+    "en": "And Pharaoh commanded his men concerning him: and they sent him away, and his wife, and all that he had.",
+    "zh": "于是法老吩咐人将亚伯兰和他妻子，并他所有的都送走了。",
+    "start": 155.82,
+    "end": 162.22
+   }
+  ],
+  "date": "2027-01-05"
+ },
+ {
+  "id": "night-13",
+  "title": "第十三夜",
+  "titleEn": "Thirteenth Night",
+  "ref": "创世记 · 第十三章",
+  "refEn": "Genesis · Chapter 13",
+  "audio": "audio/night-13.mp3",
+  "duration": 140.88,
+  "units": [
+   {
+    "en": "Genesis, chapter thirteen.",
+    "zh": "创世记 第十三章",
+    "start": 0.42,
+    "end": 2.52
+   },
+   {
+    "en": "And Abram went up out of Egypt, he, and his wife, and all that he had, and Lot with him, into the south.",
+    "zh": "亚伯兰带著他的妻子与罗得，并一切所有的，都从埃及上南地去。",
+    "start": 2.52,
+    "end": 9.12
+   },
+   {
+    "en": "And Abram was very rich in cattle, in silver, and in gold.",
+    "zh": "亚伯兰的金、银、牲畜极多。",
+    "start": 9.12,
+    "end": 13.38
+   },
+   {
+    "en": "And he went on his journeys from the south even to Bethel, unto the place where his tent had been at the beginning, between Bethel and Hai;",
+    "zh": "他从南地渐渐往伯特利去，到了伯特利和艾的中间，就是从前支搭帐棚的地方，",
+    "start": 13.38,
+    "end": 20.64
+   },
+   {
+    "en": "Unto the place of the altar, which he had made there at the first:",
+    "zh": "也是他起先筑坛的地方；",
+    "start": 20.64,
+    "end": 24
+   },
+   {
+    "en": "and there Abram called on the name of the LORD.",
+    "zh": "他又在那里求告耶和华的名。",
+    "start": 24,
+    "end": 27.42
+   },
+   {
+    "en": "And Lot also, which went with Abram, had flocks, and herds, and tents.",
+    "zh": "与亚伯兰同行的罗得也有牛群、羊群、帐棚。",
+    "start": 27.42,
+    "end": 32.52
+   },
+   {
+    "en": "And the land was not able to bear them, that they might dwell together:",
+    "zh": "那地容不下他们；",
+    "start": 32.52,
+    "end": 35.82
+   },
+   {
+    "en": "for their substance was great, so that they could not dwell together.",
+    "zh": "因为他们的财物甚多，使他们不能同居。",
+    "start": 35.82,
+    "end": 39.12
+   },
+   {
+    "en": "And there was a strife between the herdmen of Abram’s cattle and the herdmen of Lot’s cattle:",
+    "zh": "当时，迦南人与比利洗人在那地居住。",
+    "start": 39.12,
+    "end": 43.74
+   },
+   {
+    "en": "and the Canaanite and the Perizzite dwelled then in the land.",
+    "zh": "亚伯兰的牧人和罗得的牧人相争。",
+    "start": 43.74,
+    "end": 47.64
+   },
+   {
+    "en": "And Abram said unto Lot, Let there be no strife, I pray thee, between me and thee, and between my herdmen and thy herdmen;",
+    "zh": "亚伯兰就对罗得说：",
+    "start": 47.64,
+    "end": 54.78
+   },
+   {
+    "en": "for we be brethren.",
+    "zh": "你我不可相争，你的牧人和我的牧人也不可相争，因为我们是骨肉【原文作弟兄】。",
+    "start": 54.78,
+    "end": 56.28
+   },
+   {
+    "en": "Is not the whole land before thee?",
+    "zh": "遍地不都在你眼前吗？",
+    "start": 56.28,
+    "end": 58.56
+   },
+   {
+    "en": "separate thyself, I pray thee, from me:",
+    "zh": "请你离开我：",
+    "start": 58.56,
+    "end": 61.92
+   },
+   {
+    "en": "if thou wilt take the left hand, then I will go to the right;",
+    "zh": "你向左，我就向右；",
+    "start": 61.92,
+    "end": 65.22
+   },
+   {
+    "en": "or if thou depart to the right hand, then I will go to the left.",
+    "zh": "你向右，我就向左。",
+    "start": 65.22,
+    "end": 69.24
+   },
+   {
+    "en": "And Lot lifted up his eyes, and beheld all the plain of Jordan, that it was well watered every where, before the LORD destroyed Sodom and Gomorrah, even as the garden of the LORD, like the land of Egypt, as thou comest unto Zoar.",
+    "zh": "罗得举目看见约但河的全平原，直到琐珥，都是滋润的，那地在耶和华未灭所多玛、蛾摩拉以先如同耶和华的园子，也像埃及地。",
+    "start": 69.24,
+    "end": 82.74
+   },
+   {
+    "en": "Then Lot chose him all the plain of Jordan; and Lot journeyed east: and they separated themselves the one from the other.",
+    "zh": "于是罗得选择约但河的全平原，往东迁移；他们就彼此分离了。",
+    "start": 82.74,
+    "end": 90
+   },
+   {
+    "en": "Abram dwelled in the land of Canaan, and Lot dwelled in the cities of the plain, and pitched his tent toward Sodom.",
+    "zh": "亚伯兰住在迦南地，罗得住在平原的城邑，渐渐挪移帐棚，直到所多玛。",
+    "start": 90,
+    "end": 96.06
+   },
+   {
+    "en": "But the men of Sodom were wicked and sinners before the LORD exceedingly.",
+    "zh": "所多玛人在耶和华面前罪大恶极。",
+    "start": 96.06,
+    "end": 100.32
+   },
+   {
+    "en": "And the LORD said unto Abram, after that Lot was separated from him, Lift up now thine eyes, and look from the place where thou art northward, and southward, and eastward, and westward:",
+    "zh": "罗得离别亚伯兰以后，耶和华对亚伯兰说：从你所在的地方，你举目向东西南北观看；",
+    "start": 100.32,
+    "end": 110.22
+   },
+   {
+    "en": "For all the land which thou seest, to thee will I give it, and to thy seed for ever.",
+    "zh": "凡你所看见的一切地，我都要赐给你和你的后裔，直到永远。",
+    "start": 110.22,
+    "end": 116.88
+   },
+   {
+    "en": "And I will make thy seed as the dust of the earth: so that if a man can number the dust of the earth, then shall thy seed also be numbered.",
+    "zh": "我也要使你的后裔如同地上的尘沙那样多，人若能数算地上的尘沙才能数算你的后裔。",
+    "start": 116.88,
+    "end": 125.7
+   },
+   {
+    "en": "Arise, walk through the land in the length of it and in the breadth of it; for I will give it unto thee.",
+    "zh": "你起来，纵横走遍这地，因为我必把这地赐给你。",
+    "start": 125.7,
+    "end": 132.06
+   },
+   {
+    "en": "Then Abram removed his tent, and came and dwelt in the plain of Mamre, which is in Hebron, and built there an altar unto the LORD.",
+    "zh": "亚伯兰就搬了帐棚，来到希伯仑幔利的橡树那里居住，在那里为耶和华筑了一座坛。",
+    "start": 132.06,
+    "end": 140.88
+   }
+  ],
+  "date": "2027-01-06"
+ },
+ {
+  "id": "night-14",
+  "title": "第十四夜",
+  "titleEn": "Fourteenth Night",
+  "ref": "创世记 · 第十四章",
+  "refEn": "Genesis · Chapter 14",
+  "audio": "audio/night-14.mp3",
+  "duration": 174.624,
+  "units": [
+   {
+    "en": "Genesis, chapter fourteen.",
+    "zh": "创世记 第十四章",
+    "start": 0.36,
+    "end": 2.76
+   },
+   {
+    "en": "And it came to pass in the days of Amraphel king of Shinar, Arioch king of Ellasar, Chedorlaomer king of Elam, and Tidal king of nations;",
+    "zh": "当暗拉非作示拿王，亚略作以拉撒王，基大老玛作以拦王，提达作戈印王的时候，",
+    "start": 2.76,
+    "end": 11.52
+   },
+   {
+    "en": "That these made war with Bera king of Sodom, and with Birsha king of Gomorrah, Shinab king of Admah, and Shemeber king of Zeboiim, and the king of Bela, which is Zoar.",
+    "zh": "他们都攻打所多玛王比拉、蛾摩拉王比沙、押玛王示纳、洗扁王善以别，和比拉王；比拉就是琐珥。",
+    "start": 11.52,
+    "end": 20.94
+   },
+   {
+    "en": "All these were joined together in the vale of Siddim, which is the salt sea.",
+    "zh": "这五王都在西订谷会合；西订谷就是盐海。",
+    "start": 20.94,
+    "end": 23.7
+   },
+   {
+    "en": "Twelve years they served Chedorlaomer, and in the thirteenth year they rebelled.",
+    "zh": "他们已经事奉基大老玛十二年，到十三年就背叛了。",
+    "start": 23.7,
+    "end": 28.68
+   },
+   {
+    "en": "And in the fourteenth year came Chedorlaomer, and the kings that were with him, and smote the Rephaims in Ashteroth Karnaim, and the Zuzims in Ham, and the Emims in Shaveh Kiriathaim,",
+    "zh": "十四年，基大老玛和同盟的王都来在亚特律加宁，杀败了利乏音人，在哈麦杀败了苏西人，在沙微基列亭杀败了以米人，",
+    "start": 28.68,
+    "end": 38.64
+   },
+   {
+    "en": "And the Horites in their mount Seir, unto Elparan, which is by the wilderness.",
+    "zh": "在何利人的西珥山杀败了何利人，一直杀到靠近旷野的伊勒巴兰。",
+    "start": 38.64,
+    "end": 42.96
+   },
+   {
+    "en": "And they returned, and came to Enmishpat, which is Kadesh, and smote all the country of the Amalekites, and also the Amorites, that dwelt in Hazezontamar.",
+    "zh": "他们回到安密巴，就是加低斯，杀败了亚玛力全地的人，以及住在哈洗逊他玛的亚摩利人。",
+    "start": 42.96,
+    "end": 52.2
+   },
+   {
+    "en": "And there went out the king of Sodom, and the king of Gomorrah, and the king of Admah, and the king of Zeboiim, and the king of Bela (the same is Zoar;) and they joined battle with them in the vale of Siddim;",
+    "zh": "于是所多玛王、蛾摩拉王、押玛王、洗扁王，和比拉王（比拉就是琐珥）都出来，在西订谷摆阵，与他们交战，",
+    "start": 52.2,
+    "end": 62.82
+   },
+   {
+    "en": "With Chedorlaomer the king of Elam, and with Tidal king of nations, and Amraphel king of Shinar, and Arioch king of Ellasar;",
+    "zh": "就是与以拦王基大老玛、戈印王提达、示拿王暗拉非、以拉撒王亚略交战；",
+    "start": 62.82,
+    "end": 69.6
+   },
+   {
+    "en": "four kings with five.",
+    "zh": "乃是四王与五王交战。",
+    "start": 69.6,
+    "end": 71.46
+   },
+   {
+    "en": "And the vale of Siddim was full of slimepits; and the kings of Sodom and Gomorrah fled, and fell there; and they that remained fled to the mountain.",
+    "zh": "西订谷有许多石漆坑。所多玛王和蛾摩拉王逃跑，有掉在坑里的，其余的人都往山上逃跑。",
+    "start": 71.46,
+    "end": 79.5
+   },
+   {
+    "en": "And they took all the goods of Sodom and Gomorrah, and all their victuals, and went their way.",
+    "zh": "四王就把所多玛和蛾摩拉所有的财物，并一切的粮食都掳掠去了；",
+    "start": 79.5,
+    "end": 83.58
+   },
+   {
+    "en": "And they took Lot, Abram’s brother’s son, who dwelt in Sodom, and his goods, and departed.",
+    "zh": "又把亚伯兰的姪儿罗得和罗得的财物掳掠去了。当时罗得正住在所多玛。",
+    "start": 83.58,
+    "end": 89.04
+   },
+   {
+    "en": "And there came one that had escaped, and told Abram the Hebrew;",
+    "zh": "有一个逃出来的人告诉希伯来人亚伯兰；",
+    "start": 89.04,
+    "end": 92.4
+   },
+   {
+    "en": "for he dwelt in the plain of Mamre the Amorite, brother of Eshcol, and brother of Aner:",
+    "zh": "亚伯兰正住在亚摩利人幔利的橡树那里。",
+    "start": 92.4,
+    "end": 97.08
+   },
+   {
+    "en": "and these were confederate with Abram.",
+    "zh": "幔利和以实各并亚乃都是弟兄，曾与亚伯兰联盟。",
+    "start": 97.08,
+    "end": 99.12
+   },
+   {
+    "en": "And when Abram heard that his brother was taken captive, he armed his trained servants, born in his own house, three hundred and eighteen, and pursued them unto Dan.",
+    "zh": "亚伯兰听见他姪儿【原文作弟兄】被掳去，就率领他家里生养的精练壮丁三百一十八人，直追到但，",
+    "start": 99.12,
+    "end": 106.98
+   },
+   {
+    "en": "And he divided himself against them, he and his servants, by night, and smote them, and pursued them unto Hobah, which is on the left hand of Damascus.",
+    "zh": "便在夜间，自己同仆人分队杀败敌人，又追到大马色左边的何把，",
+    "start": 106.98,
+    "end": 114.36
+   },
+   {
+    "en": "And he brought back all the goods, and also brought again his brother Lot, and his goods, and the women also, and the people.",
+    "zh": "将被掳掠的一切财物夺回来，连他姪儿罗得和他的财物，以及妇女、人民也都夺回来。",
+    "start": 114.36,
+    "end": 120.66
+   },
+   {
+    "en": "And the king of Sodom went out to meet him after his return from the slaughter of Chedorlaomer, and of the kings that were with him, at the valley of Shaveh, which is the king’s dale.",
+    "zh": "亚伯兰杀败基大老玛和与他同盟的王回来的时候，所多玛王出来，在沙微谷迎接他；沙微谷就是王谷。",
+    "start": 120.66,
+    "end": 128.52
+   },
+   {
+    "en": "And Melchizedek king of Salem brought forth bread and wine:",
+    "zh": "又有撒冷王麦基洗德带著饼和酒出来迎接；",
+    "start": 128.52,
+    "end": 131.46
+   },
+   {
+    "en": "and he was the priest of the most high God.",
+    "zh": "他是至高神的祭司。",
+    "start": 131.46,
+    "end": 133.8
+   },
+   {
+    "en": "And he blessed him, and said, Blessed be Abram of the most high God, possessor of heaven and earth:",
+    "zh": "他为亚伯兰祝福，说：愿天地的主、至高的神赐福与亚伯兰！",
+    "start": 133.8,
+    "end": 138.78
+   },
+   {
+    "en": "And blessed be the most high God, which hath delivered thine enemies into thy hand.",
+    "zh": "至高的神把敌人交在你手里，是应当称颂的！",
+    "start": 138.78,
+    "end": 143.16
+   },
+   {
+    "en": "And he gave him tithes of all.",
+    "zh": "亚伯兰就把所得的拿出十分之一来，给麦基洗德。",
+    "start": 143.16,
+    "end": 145.32
+   },
+   {
+    "en": "And the king of Sodom said unto Abram, Give me the persons, and take the goods to thyself.",
+    "zh": "所多玛王对亚伯兰说：你把人口给我，财物你自己拿去吧！",
+    "start": 145.32,
+    "end": 150.6
+   },
+   {
+    "en": "And Abram said to the king of Sodom, I have lift up mine hand unto the LORD, the most high God, the possessor of heaven and earth,",
+    "zh": "亚伯兰对所多玛王说：我已经向天地的主─至高的神耶和华起誓：",
+    "start": 150.6,
+    "end": 157.62
+   },
+   {
+    "en": "That I will not take from a thread even to a shoelatchet, and that I will not take any thing that is thine, lest thou shouldest say, I have made Abram rich:",
+    "zh": "凡是你的东西，就是一根线、一根鞋带，我都不拿，免得你说：我使亚伯兰富足！",
+    "start": 157.62,
+    "end": 166.56
+   },
+   {
+    "en": "Save only that which the young men have eaten, and the portion of the men which went with me, Aner, Eshcol, and Mamre; let them take their portion.",
+    "zh": "只有仆人所吃的，并与我同行的亚乃、以实各、幔利所应得的分，可以任凭他们拿去。",
+    "start": 166.56,
+    "end": 174.62
+   }
+  ],
+  "date": "2027-01-07"
+ },
+ {
+  "id": "night-15",
+  "title": "第十五夜",
+  "titleEn": "Fifteenth Night",
+  "ref": "创世记 · 第十五章",
+  "refEn": "Genesis · Chapter 15",
+  "audio": "audio/night-15.mp3",
+  "duration": 137.904,
+  "units": [
+   {
+    "en": "Genesis, chapter fifteen.",
+    "zh": "创世记 第十五章",
+    "start": 0.42,
+    "end": 2.7
+   },
+   {
+    "en": "After these things the word of the LORD came unto Abram in a vision, saying, Fear not, Abram: I am thy shield, and thy exceeding great reward.",
+    "zh": "这事以后，耶和华在异象中有话对亚伯兰说：亚伯兰，你不要惧怕！我是你的盾牌，必大大的赏赐你。",
+    "start": 2.7,
+    "end": 10.74
+   },
+   {
+    "en": "And Abram said, LORD God, what wilt thou give me, seeing I go childless, and the steward of my house is this Eliezer of Damascus?",
+    "zh": "亚伯兰说：主耶和华啊，我既无子，你还赐我什么呢？并且要承受我家业的是大马色人以利以谢。",
+    "start": 10.74,
+    "end": 17.76
+   },
+   {
+    "en": "And Abram said, Behold, to me thou hast given no seed: and, lo, one born in my house is mine heir.",
+    "zh": "亚伯兰又说：你没有给我儿子；那生在我家中的人就是我的后嗣。",
+    "start": 17.76,
+    "end": 24.78
+   },
+   {
+    "en": "And, behold, the word of the LORD came unto him, saying, This shall not be thine heir; but he that shall come forth out of thine own bowels shall be thine heir.",
+    "zh": "耶和华又有话对他说：这人必不成为你的后嗣；你本身所生的才成为你的后嗣。",
+    "start": 24.78,
+    "end": 34.02
+   },
+   {
+    "en": "And he brought him forth abroad, and said, Look now toward heaven, and tell the stars, if thou be able to number them: and he said unto him, So shall thy seed be.",
+    "zh": "于是领他走到外边，说：你向天观看，数算众星，能数得过来吗？又对他说：你的后裔将要如此。",
+    "start": 34.02,
+    "end": 43.92
+   },
+   {
+    "en": "And he believed in the LORD; and he counted it to him for righteousness.",
+    "zh": "亚伯兰信耶和华，耶和华就以此为他的义。",
+    "start": 43.92,
+    "end": 48.18
+   },
+   {
+    "en": "And he said unto him, I am the LORD that brought thee out of Ur of the Chaldees, to give thee this land to inherit it.",
+    "zh": "耶和华又对他说：我是耶和华，曾领你出了迦勒底的吾珥，为要将这地赐你为业。",
+    "start": 48.18,
+    "end": 55.26
+   },
+   {
+    "en": "And he said, LORD God, whereby shall I know that I shall inherit it?",
+    "zh": "亚伯兰说：主耶和华啊，我怎能知道必得这地为业呢？",
+    "start": 55.26,
+    "end": 59.1
+   },
+   {
+    "en": "And he said unto him, Take me an heifer of three years old, and a she goat of three years old, and a ram of three years old, and a turtledove, and a young pigeon.",
+    "zh": "他说：你为我取一只三年的母牛，一只三年的母山羊，一只三年的公绵羊，一只斑鸠，一只雏鸽。",
+    "start": 59.1,
+    "end": 68.88
+   },
+   {
+    "en": "And he took unto him all these, and divided them in the midst, and laid each piece one against another: but the birds divided he not.",
+    "zh": "亚伯兰就取了这些来，每样劈开，分成两半，一半对著一半地摆列，只有鸟没有劈开。",
+    "start": 68.88,
+    "end": 77.04
+   },
+   {
+    "en": "And when the fowls came down upon the carcases, Abram drove them away.",
+    "zh": "有鸷鸟下来，落在那死畜的肉上，亚伯兰就把他吓飞了。",
+    "start": 77.04,
+    "end": 81.18
+   },
+   {
+    "en": "And when the sun was going down, a deep sleep fell upon Abram;",
+    "zh": "日头正落的时候，亚伯兰沉沉地睡了；",
+    "start": 81.18,
+    "end": 84.36
+   },
+   {
+    "en": "and, lo, an horror of great darkness fell upon him.",
+    "zh": "忽然有惊人的大黑暗落在他身上。",
+    "start": 84.36,
+    "end": 87.42
+   },
+   {
+    "en": "And he said unto Abram, Know of a surety that thy seed shall be a stranger in a land that is not theirs, and shall serve them; and they shall afflict them four hundred years;",
+    "zh": "耶和华对亚伯兰说：你要的确知道，你的后裔必寄居别人的地，又服事那地的人；那地的人要苦待他们四百年。",
+    "start": 87.42,
+    "end": 96.6
+   },
+   {
+    "en": "And also that nation, whom they shall serve, will I judge: and afterward shall they come out with great substance.",
+    "zh": "并且他们所要服事的那国，我要惩罚，后来他们必带著许多财物从那里出来。",
+    "start": 96.6,
+    "end": 102.78
+   },
+   {
+    "en": "And thou shalt go to thy fathers in peace; thou shalt be buried in a good old age.",
+    "zh": "但你要享大寿数，平平安安地归到你列祖那里，被人埋葬。",
+    "start": 102.78,
+    "end": 107.94
+   },
+   {
+    "en": "But in the fourth generation they shall come hither again: for the iniquity of the Amorites is not yet full.",
+    "zh": "到了第四代，他们必回到此地，因为亚摩利人的罪孽还没有满盈。",
+    "start": 107.94,
+    "end": 113.94
+   },
+   {
+    "en": "And it came to pass, that, when the sun went down, and it was dark, behold a smoking furnace, and a burning lamp that passed between those pieces.",
+    "zh": "日落天黑，不料有冒烟的炉并烧著的火把从那些肉块中经过。",
+    "start": 113.94,
+    "end": 120.3
+   },
+   {
+    "en": "In the same day the LORD made a covenant with Abram, saying, Unto thy seed have I given this land, from the river of Egypt unto the great river, the river Euphrates:",
+    "zh": "当那日，耶和华与亚伯兰立约，说：我已赐给你的后裔，从埃及河直到伯拉大河之地，",
+    "start": 120.3,
+    "end": 127.92
+   },
+   {
+    "en": "The Kenites, and the Kenizzites, and the Kadmonites,",
+    "zh": "就是基尼人、基尼洗人、甲摩尼人、",
+    "start": 127.92,
+    "end": 130.86
+   },
+   {
+    "en": "And the Hittites, and the Perizzites, and the Rephaims,",
+    "zh": "赫人、比利洗人、利乏音人、",
+    "start": 130.86,
+    "end": 133.98
+   },
+   {
+    "en": "And the Amorites, and the Canaanites, and the Girgashites, and the Jebusites.",
+    "zh": "亚摩利人、迦南人、革迦撒人、耶布斯人之地。",
+    "start": 133.98,
+    "end": 137.9
+   }
+  ],
+  "date": "2027-01-08"
  }
 ];
